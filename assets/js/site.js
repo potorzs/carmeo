@@ -18,7 +18,7 @@
     });
   }
 
-  // Language drop-down (phones and tablets): close on an outside tap or Escape, and not open together with the menu
+  // Language drop-down (every width since 2026-11-30): close on an outside tap or Escape, and not open together with the menu
   var dd = document.querySelector('.langdd');
   if (dd) {
     // pointerdown, not click: iOS Safari sends no click to the document for a tap on plain text

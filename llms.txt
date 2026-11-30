@@ -4,7 +4,7 @@
 
 Unofficial app – not made, affiliated with or endorsed by Chery, Chery Europe, Omoda & Jaecoo or their affiliates. Chery, Omoda, Jaecoo and model names are trademarks of their owners.
 
-Website languages: Magyar (https://getcarmeo.app/hu/), English (https://getcarmeo.app/), Română (https://getcarmeo.app/ro/), Español (https://getcarmeo.app/es/).
+Website languages: Magyar (https://getcarmeo.app/hu/), English (https://getcarmeo.app/), Română (https://getcarmeo.app/ro/), Español (https://getcarmeo.app/es/), Polski (https://getcarmeo.app/pl/).
 Contact: support@getcarmeo.app
 App Store (iPhone): https://apps.apple.com/app/carmeo/id6833120705
 Google Play (Android): https://play.google.com/store/apps/details?id=app.pzstm.carcompanion
