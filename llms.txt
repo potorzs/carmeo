@@ -55,11 +55,15 @@ No. Carmeo reads what the car has already reported to the manufacturer’s onlin
 
 ### Which languages and units does it support?
 
-English, Hungarian, Romanian, Spanish and Polish (from 1.9.5, beta). Costs in euro, forint, lei or pounds, distances in kilometres or miles, and a right-hand-drive view.
+English, Hungarian, Romanian, Spanish, Polish (from 1.9.5, beta) and German (from 1.9.6, beta). Costs in euro, forint, lei or pounds, distances in kilometres or miles, and a right-hand-drive view.
 
 ### Can my family use it too?
 
 Yes. Invite up to five people with their own Carmeo account and decide what each may do: just look, look and use the climate, or everything. Your location is shared only if you switch it on.
+
+### Locked out?
+
+If your phone is with you: open Carmeo (or the “Car locked automatically” notification) and tap Unlock. If the phone is inside too: sign in to Carmeo on any phone – a friend’s too – with your e-mail, then Unlock; or use the manufacturer’s app. Share the car with someone you trust (Settings → Sharing, role Everything) – they can unlock it from their own phone. Rather not? Switch the automatic lock off (Settings → Security), or only for some places (Settings → Places).
 
 ### Does it cost anything?
 
