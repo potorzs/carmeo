@@ -55,7 +55,7 @@ No. Carmeo reads what the car has already reported to the manufacturer’s onlin
 
 ### Which languages and units does it support?
 
-English, Hungarian, Romanian, Spanish, Polish (from 1.9.5, beta) and German (from 1.9.6, beta). Costs in euro, forint, lei or pounds, distances in kilometres or miles, and a right-hand-drive view.
+English, Hungarian, Romanian, Spanish, Polish (from 1.9.5, beta) and German (from 1.9.6, beta). Costs in euro, forint, lei, pounds, złoty or Swiss francs, distances in kilometres or miles, and a right-hand-drive view.
 
 ### Can my family use it too?
 
