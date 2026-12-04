@@ -376,3 +376,21 @@ html:not(.js) .hero-bg{padding-top:0}
 @media (max-width:420px){
   .tabs button{padding:0 8px;font-size:12.5px}
 }
+
+/* donate page (2026-12-04): Ko-fi + Revolut cards; the QR is for a second screen, so phones hide it (the button opens Revolut) */
+.support .btns{display:flex;flex-wrap:wrap;gap:10px}
+.donate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.dcard{padding:28px;border-radius:24px;background:var(--card);border:1px solid var(--card-line);display:flex;flex-direction:column;gap:12px}
+.dcard h2{font-size:24px;line-height:1.2;font-weight:600}
+.dcard p{color:var(--sub);font-size:16px}
+.dcard .tag{font-family:var(--head);font-size:22px;font-weight:600;color:var(--text)}
+.dcard .qr{width:176px;height:176px;border-radius:12px;background:#fff}
+.dcard .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.dnote{color:var(--mute);font-size:14px;margin-top:20px}
+@media (max-width:760px){
+  .donate{grid-template-columns:minmax(0,1fr)}
+  .dcard{padding:22px}
+}
+@media (max-width:560px){
+  .dcard .qr{display:none}
+}

@@ -9,6 +9,7 @@ Contact: support@getcarmeo.app
 App Store (iPhone): https://apps.apple.com/app/carmeo/id6833120705
 Google Play (Android): https://play.google.com/store/apps/details?id=app.pzstm.carcompanion
 Donations (Ko-fi): https://ko-fi.com/carmeoapp
+Donate: https://getcarmeo.app/donate/ (Ko-fi or Revolut)
 Telegram channel: https://t.me/getcarmeo
 
 ## Features
@@ -67,7 +68,7 @@ If your phone is with you: open Carmeo (or the “Car locked automatically” no
 
 ### Does it cost anything?
 
-No. Carmeo is free to use. If you like it, you can donate on Ko-fi.
+No. Carmeo is free to use. If you like it, you can [donate via Ko-fi or Revolut](https://getcarmeo.app/donate/).
 
 ### How do I delete my data?
 
@@ -80,6 +81,7 @@ An independent hobby developer in Budapest who drives a Tiggo 9 himself. Carmeo 
 ## Pages
 
 - [What’s new](https://getcarmeo.app/whats-new.html): What changed in each version of Carmeo, the unofficial companion app for Chery, Omoda and Jaecoo cars – newest first.
+- [Donate](https://getcarmeo.app/donate/): Carmeo is free, ad-free and made by one person. Donations cover the server and the database. Every feature stays free either way.
 - [Privacy Policy](https://getcarmeo.app/privacy.html)
 - [Terms of Use](https://getcarmeo.app/terms.html)
 - [Delete your account](https://getcarmeo.app/delete-account.html)
