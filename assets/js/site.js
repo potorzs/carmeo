@@ -2,6 +2,35 @@
 (function () {
   'use strict';
 
+  // Light / dark theme (2026-12-05): <head> already set html[data-theme] (stored choice, else the device setting).
+  // The button stores the choice in this browser only (localStorage "theme"); without a stored choice the page
+  // follows the device when it changes (e.g. automatic dark mode in the evening).
+  var root = document.documentElement;
+  var tbtn = document.querySelector('.themebtn');
+  var tmeta = document.querySelector('meta[name="theme-color"]');
+  var setTheme = function (t) {
+    root.setAttribute('data-theme', t);
+    if (tbtn) tbtn.setAttribute('aria-pressed', t === 'light' ? 'true' : 'false');
+    if (tmeta) tmeta.setAttribute('content', t === 'light' ? '#BFEAEF' : '#0A3A45');
+  };
+  setTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
+  if (tbtn) {
+    tbtn.addEventListener('click', function () {
+      var t = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      setTheme(t);
+      try { localStorage.setItem('theme', t); } catch (e) { /* private mode: only for this page view */ }
+    });
+  }
+  if (window.matchMedia) {
+    var mq = window.matchMedia('(prefers-color-scheme: light)');
+    var follow = function () {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) { /* ignore */ }
+      if (saved !== 'light' && saved !== 'dark') setTheme(mq.matches ? 'light' : 'dark');
+    };
+    if (mq.addEventListener) mq.addEventListener('change', follow); else if (mq.addListener) mq.addListener(follow);
+  }
+
   // Mobile menu
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('nav');
