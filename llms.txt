@@ -4,7 +4,7 @@
 
 Unofficial app – not made, affiliated with or endorsed by Chery, Chery Europe, Omoda & Jaecoo, Ebro or their affiliates. Chery, Omoda, Jaecoo, Ebro and model names are trademarks of their owners.
 
-Website languages: Magyar (https://getcarmeo.app/hu/), English (https://getcarmeo.app/), Română (https://getcarmeo.app/ro/), Español (https://getcarmeo.app/es/), Polski (https://getcarmeo.app/pl/), Deutsch (https://getcarmeo.app/de/), Čeština (https://getcarmeo.app/cs/), Slovenčina (https://getcarmeo.app/sk/).
+Website languages: Magyar (https://getcarmeo.app/hu/), English (https://getcarmeo.app/), Română (https://getcarmeo.app/ro/), Español (https://getcarmeo.app/es/), Polski (https://getcarmeo.app/pl/), Deutsch (https://getcarmeo.app/de/), Čeština (https://getcarmeo.app/cs/), Slovenčina (https://getcarmeo.app/sk/), Italiano (https://getcarmeo.app/it/).
 Contact: support@getcarmeo.app
 App Store (iPhone): https://apps.apple.com/app/carmeo/id6833120705
 Google Play (Android): https://play.google.com/store/apps/details?id=app.pzstm.carcompanion
@@ -56,7 +56,7 @@ No. Carmeo reads what the car has already reported to the manufacturer’s onlin
 
 ### Which languages and units does it support?
 
-English, Hungarian, Romanian, Spanish, Polish (from 1.9.5), German (from 1.9.6), Czech and Slovak (from 1.9.7, beta). Costs in euro, forint, lei, pounds, złoty, Swiss francs or Czech koruna, distances in kilometres or miles, and a right-hand-drive view.
+English, Hungarian, Romanian, Spanish, Polish (from 1.9.5), German (from 1.9.6), Czech and Slovak (from 1.9.7, beta), Italian (from 1.9.9, beta). Costs in euro, forint, lei, pounds, złoty, Swiss francs or Czech koruna, distances in kilometres or miles, and a right-hand-drive view.
 
 ### Can my family use it too?
 
