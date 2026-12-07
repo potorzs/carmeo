@@ -38,6 +38,10 @@ Your car only talks to the manufacturer’s online service. Carmeo uses that sam
 
 The car clouds allow one signed-in app per account. Share your car with a second account in the official app and connect that one to Carmeo – both keep working.
 
+### Why does Carmeo suggest a second car account?
+
+The car clouds allow only one signed-in app per account. In the car app, share your car with a second account (“Remote-control access”) and connect that one in Carmeo – your own car app stays signed in.
+
 ### Can my car account get into trouble?
 
 Carmeo is unofficial, and the manufacturers’ terms restrict access by other apps – so they could restrict an account that uses Carmeo. That is why we recommend connecting a second account the car is shared with, not your main one. Details are in the [Terms of Use](https://getcarmeo.app/terms.html).
