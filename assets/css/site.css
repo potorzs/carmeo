@@ -279,6 +279,10 @@ h1,h2,h3{font-family:var(--head);text-wrap:balance}
 .rel{display:flex;flex-wrap:wrap;gap:8px 40px;padding:32px 0;border-top:1px solid var(--card-line);scroll-margin-top:24px}
 .rel .ver{flex:0 0 200px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 .rel h2{font-size:34px;line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.rels .also{padding:32px 0 0;border-top:1px solid var(--card-line)}   /* 2026-12-08: betas that reached the stores inside a later version */
+.rels .also h2{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acc-text)}
+.rels .also+.rel{border-top:0}
+.rel.sub h2{font-size:26px}
 .rel time{color:var(--mute);font-size:15px}
 .badge{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--on-acc);background:var(--acc);border-radius:999px;padding:3px 10px}
 .badge.beta{color:var(--acc-text);background:transparent;box-shadow:inset 0 0 0 1.5px var(--acc-text)}
@@ -341,6 +345,8 @@ html:not(.js) .hero-bg{padding-top:0}
   .n-hero h1{font-size:38px}
   .n-hero{padding-bottom:40px}
   .rel{padding:24px 0}
+  .rel.sub h2{font-size:26px}
+  .rels .also{padding-top:24px}
   .rel .ver{flex:1 1 100%;flex-direction:row;align-items:center;flex-wrap:wrap;gap:10px}
   .faq p{padding-right:0}
   .stores{align-self:stretch;flex-direction:column}
