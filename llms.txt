@@ -46,6 +46,10 @@ The car clouds allow only one signed-in app per account. In the car app, share y
 
 Carmeo is unofficial, and the manufacturers’ terms restrict access by other apps – so they could restrict an account that uses Carmeo. That is why we recommend connecting a second account the car is shared with, not your main one. Details are in the [Terms of Use](https://getcarmeo.app/terms.html).
 
+### Can I unlock the car from the widget? Is it safe?
+
+Yes, from 1.10.1: the widget’s and Control Center’s Unlock button opens Carmeo, which asks for your face or fingerprint (or the phone’s code) every time – only then does it unlock, from the signed-in app. The widget itself can only lock; its key can never unlock, not even on the server.
+
 ### What if the manufacturer changes its service?
 
 Then a feature can stop working until Carmeo is updated. Carmeo depends on the same online services as the official app, and the manufacturers can change them at any time.
