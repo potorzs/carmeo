@@ -125,18 +125,25 @@
       var bar = document.createElement('div');
       bar.className = 'langhint';
       bar.setAttribute('lang', want);
-      bar.innerHTML = '<div class="wrap"><p></p><a class="btn btn-primary"></a><button type="button" class="x">' +
+      // 2026-12-11 (UI/UX review 2, point 1): a thin bar above the header – the card at the bottom covered the hero phone
+      bar.innerHTML = '<div class="wrap"><span class="g"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">' +
+        '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><p></p><a class="go"></a><button type="button" class="x">' +
         '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>';
       bar.querySelector('p').textContent = h.hint;
       var go = bar.querySelector('a');
-      go.textContent = h.btn;
+      go.innerHTML = '<span></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>';
+      go.querySelector('span').textContent = h.btn;
       go.href = link.getAttribute('href');
       go.setAttribute('hreflang', want);
       go.addEventListener('click', function () { store('lang', want); });
+      var fit = function () { root.style.setProperty('--hint', bar.isConnected ? bar.offsetHeight + 'px' : '0px'); };
       var x = bar.querySelector('.x');
       x.setAttribute('aria-label', h.close);
-      x.addEventListener('click', function () { store('langHint', 'off'); bar.remove(); });
-      document.body.appendChild(bar);   // a card at the bottom of the screen: within thumb reach, and the page does not jump
+      x.addEventListener('click', function () { store('langHint', 'off'); bar.remove(); fit(); });
+      var head = document.querySelector('.site-header');
+      document.body.insertBefore(bar, head || document.body.firstChild);
+      fit();
+      window.addEventListener('resize', fit);
     }
   }
 

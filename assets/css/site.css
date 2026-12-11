@@ -476,19 +476,9 @@ html[data-theme=light] .themebtn .sun{display:block}
   .bento.r2 .tile.c+.tile.c{margin-top:0}
   .bento.r3{margin-top:10px}
 }
-/* 5 – the language suggestion: a card at the bottom of the screen */
-.langhint{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;display:flex;justify-content:center;pointer-events:none}
-.langhint .wrap{pointer-events:auto;display:flex;align-items:center;gap:12px 16px;max-width:620px;margin:0;padding:14px 14px 14px 20px;border-radius:18px;background:var(--pop);border:1px solid var(--ctl-line);box-shadow:0 18px 48px var(--pop-shadow)}
-.langhint p{flex:1 1 auto;color:var(--text);font-size:15px;line-height:1.35}
-.langhint .btn{flex-shrink:0;min-height:44px;padding:10px 16px;white-space:nowrap}
+/* 5 – the language suggestion (2026-12-11: a thin bar above the header, see „UI/UX review 2” below) */
 .langhint .x{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;border:0;background:transparent;color:var(--sub);cursor:pointer}
 .langhint .x:hover{color:var(--text);background:var(--pop-hover)}
-@media (max-width:520px){
-  .langhint{left:10px;right:10px;bottom:10px}
-  .langhint .wrap{flex-wrap:wrap;padding:14px 8px 12px 16px}
-  .langhint p{flex:1 1 0}
-  .langhint .btn{order:3;flex:1 1 100%;margin-right:8px}
-}
 @media print{.langhint{display:none}}
 /* 6 – What's new: a short pill, the older versions behind „Earlier versions” */
 .badge{white-space:nowrap}
@@ -510,3 +500,67 @@ html[data-theme=light] .themebtn .sun{display:block}
   .steps .shot{max-width:none;margin-top:auto}
 }
 @media (max-width:760px){.cta-row .btn.two{align-self:center}}   /* 1 – the tester button under the store badge, not wider than it */
+/* ================================================================ 2026-12-11 – web UI/UX review 2 */
+/* 1 – the language suggestion: a thin bar above the header (not a card over the hero phone); ✕ is remembered (localStorage) */
+.langhint{position:relative;z-index:6;background:var(--hi);border-bottom:1px solid var(--hi-line)}
+.langhint .wrap{display:flex;align-items:center;justify-content:center;gap:4px 14px;max-width:1240px;margin:0 auto;min-height:44px;padding:4px 8px 4px 24px;border:0;border-radius:0;background:none;box-shadow:none;flex-wrap:wrap}
+.langhint .g{display:inline-flex;color:var(--acc2)}
+.langhint p{flex:0 1 auto;font-size:14px;line-height:1.3;color:var(--p2)}
+.langhint .go{display:inline-flex;align-items:center;gap:6px;min-height:36px;font-size:14px;font-weight:600;color:var(--link);text-decoration:none;white-space:nowrap}
+.langhint .go:hover{color:var(--link-hover)}
+.langhint .x{width:36px;height:36px;margin-left:4px;border-radius:10px}
+.site-header{top:var(--hint,0px)}
+@media (max-width:520px){
+  .langhint .wrap{justify-content:flex-start;padding:4px 4px 4px 16px;gap:0 10px}
+  .langhint .g{display:none}
+  .langhint p{flex:1 1 0;font-size:13px}
+  .langhint .go{font-size:13px}
+}
+/* 2 + 5 – the tester way as a quiet text link under the store badges (hero and the closing download block) */
+.tlink{margin-top:10px;font-size:15px;text-align:center}
+.tlink a{display:inline-block;padding:9px 0;line-height:1.45;color:var(--soft);text-decoration:underline;text-decoration-color:var(--ghost-line);text-underline-offset:4px}
+.tlink a span{color:var(--mute)}
+.tlink a svg{display:inline-block;vertical-align:-2px;margin-left:4px}
+.tlink a:hover{color:var(--text);text-decoration-color:currentColor}
+.dl{padding-top:40px;padding-bottom:72px}
+.dl .cta{margin-top:0}
+.dl .tlink{text-align:left;padding-left:48px}
+@media (max-width:760px){.dl{padding-top:28px;padding-bottom:48px}.dl .tlink{text-align:center;padding-left:0}}
+/* 4 – feature cards: one picture area per row, the picture at the top of it; „Learn more” quieter (the whole card is the link) */
+.tile .more{color:var(--mute);font-size:14px;font-weight:500;transition:color .15s}
+.tile .more svg{width:14px;height:14px}
+.tile:hover .more,.tile:focus-visible .more{color:var(--acc2)}
+@media (min-width:761px){
+  .bento.r2 .tile.row2 .vis{height:300px;margin:4px -32px -32px;padding:0 32px;justify-content:flex-start;align-items:center;overflow:hidden;
+    -webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+  .bento.r2 .tile.row2 .vis>*{width:100%;max-width:300px}
+  .tile.row2 .peek{margin-bottom:0;height:auto;width:100%;max-width:300px}
+  .tile.row2 .peek img{margin-top:0}
+  .bento.r3 .tile.small{padding-bottom:0}
+  .bento.r3 .tile.small .vis{display:block;height:170px;margin:auto -6px 0;overflow:hidden;border-radius:14px 14px 0 0;border:1px solid var(--card-line);border-bottom:0;
+    -webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+  .bento.r3 .tile.small .more{margin-top:0}
+  .bento.r3 .tile.small .vis{margin-top:auto}
+  .bento.r3 .tile .m{display:block;color:var(--sub);font-size:15px}
+}
+/* 6 – FAQ: six questions, the rest behind „More questions” */
+.faq .faq-more{border-top:1px solid var(--card-line)}
+.faq .faq-more>summary{justify-content:flex-start;gap:8px;min-height:64px;font-family:var(--head);font-size:19px;font-weight:600;color:var(--link)}
+.faq .faq-more>summary span{color:var(--mute);font-weight:500}
+.faq .faq-more>summary .chev{width:18px;height:18px;transition:transform .2s}
+.faq .faq-more[open]>summary .chev{transform:rotate(180deg)}
+.faq .faq-more details:first-child{border-top:1px solid var(--card-line)}
+/* 8 – steps: at most two lines of text – kept by the shorter texts (content*.py), no CSS needed */
+/* 9 – privacy: the intro stays in view (sticky) and a quiet shield fills the column */
+@media (min-width:901px){
+  .facts-wrap{align-items:flex-start}
+  .facts-wrap .intro{position:sticky;top:32px}
+}
+.shield{margin-top:28px;color:var(--acc2);opacity:.9}
+@media (max-width:900px){.shield{display:none}}
+/* 10 – phones: one widget (the large one) is enough */
+@media (max-width:760px){
+  .widgets .pair>div>img,.widgets hr,.widgets .classic{display:none}
+  .widgets .pair>img{width:100%;flex-basis:100%}
+}
+@media (max-width:520px){.tlink a span{display:none}}
