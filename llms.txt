@@ -11,6 +11,7 @@ Google Play (Android): https://play.google.com/store/apps/details?id=app.pzstm.c
 Donations (Ko-fi): https://ko-fi.com/carmeoapp
 Donate: https://getcarmeo.app/donate/ (Ko-fi or Revolut)
 Telegram channel: https://t.me/getcarmeo
+Facebook page: https://www.facebook.com/getcarmeo/
 
 ## Features
 
