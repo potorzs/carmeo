@@ -25,6 +25,18 @@ Facebook page: https://www.facebook.com/getcarmeo/
 - [Tyres, service, documents](https://getcarmeo.app/features/service.html): Tyre pressures, the next service, the vignette, the MOT and the insurance – Carmeo keeps the dates and reminds you in time.
 - [Security built in](https://getcarmeo.app/features/security.html): Two-step sign-in, a list of every signed-in phone, a lock on the sensitive commands – and clear rules about what Carmeo stores.
 
+## Explore Carmeo 2.0
+
+- [Your car in 3D](https://getcarmeo.app/features/status.html#studio)
+- [Time Machine](https://getcarmeo.app/features/trips.html#time-machine)
+- [Insights](https://getcarmeo.app/features/trips.html#insights)
+- [Challenges and badges](https://getcarmeo.app/features/costs.html#badges)
+- [Doors and windows](https://getcarmeo.app/features/status.html#open)
+- [Climate 2.0](https://getcarmeo.app/features/remote-control.html#climate)
+- [Carmeo Motion](https://getcarmeo.app/features/charging.html#motion)
+- [Range simulator](https://getcarmeo.app/features/status.html#range)
+- [Privacy mode](https://getcarmeo.app/features/security.html#privacy-mode)
+
 ## FAQ
 
 ### Which cars work with Carmeo?

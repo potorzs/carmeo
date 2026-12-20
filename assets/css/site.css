@@ -564,3 +564,72 @@ html[data-theme=light] .themebtn .sun{display:block}
   .widgets .pair>img{width:100%;flex-basis:100%}
 }
 @media (max-width:520px){.tlink a span{display:none}}
+
+/* Carmeo 2.0 – app views from the released version */
+.v2-entry{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;justify-content:center}
+.v2-entry a{font-size:15px;font-weight:650;text-underline-offset:4px;padding-block:6px}
+.stage .flcol{gap:20px;max-width:348px}
+.stage .tabs{max-width:100%}
+.stage .tabs button{padding-inline:13px}
+.v2{padding-block:72px;overflow-wrap:anywhere}
+.v2[id],.v2 [id]{scroll-margin-top:96px}
+.v2>.h2{text-align:center}
+.v2-all{display:block;width:fit-content;margin:10px auto 28px;padding-block:6px;font-weight:600;text-underline-offset:4px}
+.v2-text img{margin-top:22px;border-radius:16px;max-width:min(100%,360px)}
+.v2-jumps{display:flex;flex-wrap:wrap;gap:8px;max-width:100%}
+.v2-jumps a{padding:9px 14px;font-size:15px;border:1px solid var(--pill-line);border-radius:24px;text-decoration:none;background:var(--pill-bg);overflow-wrap:anywhere}
+.v2-jumps a:hover{border-color:var(--acc)}
+.v2 h2:not(.h2){font-size:clamp(28px,3vw,40px);line-height:1.09;letter-spacing:-.03em}
+.v2 p:not(.label){color:var(--soft);margin-top:12px}
+.studio,.v2-detail,.v2-tile{background:var(--card);border-radius:28px;border:1px solid var(--card-line)}
+.studio,.v2-detail{display:grid;align-items:center;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:32px;padding:clamp(28px,4vw,60px)}
+.studio{padding-block:32px;background:radial-gradient(ellipse 52% 85% at 73% 37%,var(--hero-1),var(--card))}
+.studio h2 a,.v2-tile{color:var(--text);text-decoration:none}
+.studio h2 a:hover,.v2-tile:hover h3{color:var(--link)}
+.studio-view{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:6px}
+.studio-view img{order:-1;display:none;width:100%;margin-top:-4%}
+.studio-view input{position:absolute;opacity:0;width:1px;height:1px}
+.studio-view label{background:var(--chip);border:1px solid var(--ctl-line);color:var(--soft);font-size:14px;font-weight:600;cursor:pointer;padding:10px 18px;border-radius:32px}
+.studio-view label:hover{border-color:var(--acc)}
+.studio-view input:checked+label{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.studio-view input:focus-visible+label{outline:2px solid var(--acc2);outline-offset:3px}
+.studio-view input:checked+label+img{display:block}
+.studio-view small{width:100%;text-align:center;font-size:12px;color:var(--sub);margin-top:10px}
+.v2-grid{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px}
+.v2-tile{display:flex;flex-direction:column;padding:clamp(22px,3vw,40px)}
+.v2-tile:hover{border-color:var(--pill-line);background:var(--hi)}
+.v2-tile h3{font-size:clamp(24px,2.4vw,32px);line-height:1.1;display:flex;align-items:center;justify-content:space-between;gap:10px;letter-spacing:-.025em}
+.v2-tile svg,.studio h2 svg{color:var(--acc-text);flex-shrink:0;width:24px;height:24px}
+.v2-art{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding-top:26px}
+.v2-art img{width:100%;max-width:380px;border-radius:16px;box-shadow:0 10px 24px var(--shadow-2)}
+.v2-open img{max-width:268px}
+.v2-motion img{max-width:322px}
+.v2-detail{margin-bottom:20px}
+.studio+.v2-detail{margin-top:20px}
+.v2-detail h2{margin:12px 0 20px}
+.v2-detail .v2-text p:last-child{color:var(--sub)}
+.v2-pair{display:flex;justify-content:center;gap:18px;min-width:0}
+.v2-pair .phone{width:260px;min-width:0;border-radius:14% / 7%;border-width:6px}
+.v2-pair .phone img{width:100%;height:auto}
+.f-hero h1,.f-sec h2{overflow-wrap:anywhere}
+@media(max-width:360px){.f-hero h1{hyphens:auto;font-size:34px}}
+@media(max-width:900px){
+  .studio,.v2-detail{grid-template-columns:minmax(0,1fr);gap:24px}
+  .studio{background:radial-gradient(ellipse 76% 45% at 50% 62%,var(--hero-1),var(--card))}
+  .studio-view{max-width:580px;justify-self:center}
+  .v2-detail .v2-text{max-width:580px;justify-self:center}
+}
+@media(max-width:760px){
+  .v2{padding-block:46px}
+  .v2-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+  .studio,.v2-detail,.v2-tile{padding:22px;border-radius:22px}
+  .studio-view label{font-size:13px;padding:10px 12px}
+  .v2-pair{gap:8px}
+  .v2-pair .phone:not(:only-child){border-width:3px}
+  .stage .tabs button{padding-inline:9px}
+}
+@media(max-width:480px){
+  .v2-pair:has(.phone + .phone){display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:18px}
+  .v2-pair .phone:not(:only-child){border-width:5px}
+  .studio-view label{padding:11px 9px}
+}
