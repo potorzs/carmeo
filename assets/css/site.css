@@ -633,3 +633,46 @@ html[data-theme=light] .themebtn .sun{display:block}
   .v2-pair .phone:not(:only-child){border-width:5px}
   .studio-view label{padding:11px 9px}
 }
+
+/* #831 · the demonstration is available on the sign-in screen. */
+.demo-link{display:inline-flex;align-items:center;gap:12px;padding:12px 18px;border:1px solid var(--pill-line);border-radius:16px;background:var(--pill-bg);color:var(--strong);text-decoration:none;font-size:15px;line-height:1.4;text-align:left}
+.demo-link:hover{border-color:var(--acc)}
+.demo-link b{color:var(--pill-text);white-space:nowrap}
+.demo-link svg{flex:none;color:var(--acc2)}
+.demo-link span{max-width:38ch}
+.demo-guide{background:var(--card);border:1px solid var(--card-line);border-radius:20px;margin-bottom:20px;padding:24px 32px}
+.demo-guide p{margin-top:8px;color:var(--sub)}
+.f-sec .more-pts{border-top:1px solid var(--card-line);padding-block:5px;margin:12px 0 0}
+.f-sec .more-pts+.more-pts{margin-top:0}
+.f-sec .more-pts summary{justify-content:space-between}
+.f-sec .more-pts[open] .points{padding-bottom:18px}
+.f-sec .more-pts .chev{flex-shrink:0}
+@media (max-width:760px){
+  .hero.wrap{gap:14px;padding-top:24px}
+  .demo-link{display:grid;grid-template-columns:1fr auto;gap:1px 14px;padding:9px 16px}
+  .demo-link svg{grid-column:2;grid-row:1/3}
+  .demo-link span{font-size:14px}
+  .hero .checks{display:none}
+  .wrap.v2,.wrap.section{padding-block:36px}
+  .wrap.v2 .v2-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+  .v2-grid .v2-tile{padding:14px 12px;border-radius:18px;gap:12px;min-width:0}
+  .v2-grid .v2-tile h3{font-size:16px;line-height:1.22;gap:5px;overflow-wrap:anywhere;hyphens:auto}
+  .v2-grid .v2-tile svg{width:15px;height:15px}
+  .v2-grid .v2-art{padding:0;justify-content:flex-end}
+  .v2-grid .v2-art img{border-radius:8px;max-width:100%}
+  .v2-grid .v2-art img+img,.v2-grid .v2-tile p{display:none}
+  #features .bento{display:grid;grid-template-columns:1fr;gap:0;margin:0}
+  #features .bento .tile{display:flex;flex-direction:row;align-items:center;gap:8px;min-height:54px;padding:13px 0;border:0;border-bottom:1px solid var(--card-line);border-radius:0;margin:0;box-shadow:none;background:none;grid-column:auto}
+  #features .bento .tile h3{font-size:18px;line-height:1.3;letter-spacing:normal}
+  #features .tile .txt{display:contents}
+  #features .tile .more{display:flex;margin:0 0 0 auto;font-size:0;gap:0}
+  #features .tile .more svg{width:20px;height:20px}
+  #features .tile :is(.ic,.shots,.vis,.peek,.chips,p,.m){display:none}
+  #features .section-head{margin-bottom:14px}
+  #how .steps{display:grid;gap:18px;margin:0;padding:0;overflow:visible}
+  #how .steps li{display:grid;grid-template-columns:36px 1fr;column-gap:12px;row-gap:4px}
+  #how .steps li::before{grid-row:1/3;font-size:28px}
+  #how .steps .shot{display:none}
+  #how .steps li p{grid-column:2}
+  .demo-guide{padding:18px}
+}

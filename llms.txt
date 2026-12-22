@@ -4,7 +4,7 @@
 
 Unofficial app – not made, affiliated with or endorsed by Chery, Chery Europe, Omoda & Jaecoo or their affiliates. Chery, Omoda, Jaecoo and model names are trademarks of their owners.
 
-Website languages: Magyar (https://getcarmeo.app/hu/), English (https://getcarmeo.app/), Română (https://getcarmeo.app/ro/), Español (https://getcarmeo.app/es/), Polski (https://getcarmeo.app/pl/), Deutsch (https://getcarmeo.app/de/), Čeština (https://getcarmeo.app/cs/), Slovenčina (https://getcarmeo.app/sk/), Italiano (https://getcarmeo.app/it/), Français (https://getcarmeo.app/fr/), Nederlands (https://getcarmeo.app/nl/).
+Website languages: Magyar (https://getcarmeo.app/hu/), English (https://getcarmeo.app/), Română (https://getcarmeo.app/ro/), Español (https://getcarmeo.app/es/), Polski (https://getcarmeo.app/pl/), Deutsch (https://getcarmeo.app/de/), Čeština (https://getcarmeo.app/cs/), Slovenčina (https://getcarmeo.app/sk/), Italiano (https://getcarmeo.app/it/), Français (https://getcarmeo.app/fr/), Nederlands (https://getcarmeo.app/nl/), Português (Portugal) (https://getcarmeo.app/pt/).
 Contact: support@getcarmeo.app
 App Store (iPhone): https://apps.apple.com/app/carmeo/id6833120705
 Google Play (Android): https://play.google.com/store/apps/details?id=app.pzstm.carcompanion
@@ -25,9 +25,9 @@ Facebook page: https://www.facebook.com/getcarmeo/
 - [Tyres, service, documents](https://getcarmeo.app/features/service.html): Tyre pressures, the next service, the vignette, the MOT and the insurance – Carmeo keeps the dates and reminds you in time.
 - [Security built in](https://getcarmeo.app/features/security.html): Two-step sign-in, a list of every signed-in phone, a lock on the sensitive commands – and clear rules about what Carmeo stores.
 
-## Explore Carmeo 2.0
+## Features
 
-- [Your car in 3D](https://getcarmeo.app/features/status.html#studio)
+- [Your car in 3D · Beta](https://getcarmeo.app/features/status.html#studio)
 - [Time Machine](https://getcarmeo.app/features/trips.html#time-machine)
 - [Insights](https://getcarmeo.app/features/trips.html#insights)
 - [Challenges and badges](https://getcarmeo.app/features/costs.html#badges)
@@ -61,7 +61,7 @@ Carmeo is unofficial, and the manufacturers’ terms restrict access by other ap
 
 ### Can I unlock the car from the widget? Is it safe?
 
-Yes, from 1.10.1: the widget’s and Control Center’s Unlock button opens Carmeo, which asks for your face or fingerprint (or the phone’s code) every time – only then does it unlock, from the signed-in app. The widget itself can only lock; its key can never unlock, not even on the server.
+Yes, the widget’s and Control Center’s Unlock button opens Carmeo, which asks for your face or fingerprint (or the phone’s code) every time – only then does it unlock, from the signed-in app. The widget itself can only lock; its key can never unlock, not even on the server.
 
 ### What if the manufacturer changes its service?
 
@@ -77,7 +77,7 @@ No. Carmeo reads what the car has already reported to the manufacturer’s onlin
 
 ### Which languages and units does it support?
 
-11 languages: English, Hungarian, Romanian, Spanish, Polish, German, Czech, Slovak, Italian, French and Dutch. Costs in euro, forint, lei, pounds, złoty, Swiss francs or Czech koruna, distances in kilometres or miles, and a right-hand-drive view.
+12 languages: English, Hungarian, Romanian, Spanish, Polish, German, Czech, Slovak, Italian, French, Dutch and European Portuguese. Costs in euro, forint, lei, pounds, złoty, Swiss francs or Czech koruna, distances in kilometres or miles, and a right-hand-drive view.
 
 ### Can my family use it too?
 

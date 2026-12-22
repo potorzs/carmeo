@@ -117,6 +117,7 @@
     var want = null;
     for (var i = 0; i < prefs.length; i++) {
       var code = String(prefs[i]).toLowerCase().split('-')[0];
+      if (code === 'pt') code = 'pt-PT';
       if (H[code]) { want = code; break; }
     }
     var link = want && want !== root.lang ? dd.querySelector('a[hreflang="' + want + '"]') : null;
