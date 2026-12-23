@@ -71,7 +71,18 @@ border:1px solid var(--pill-line);list-style:none;color:var(--strong)}
 #v2-2-0 .test-guide::before{display:none}
 @media(max-width:620px){.phone-stage{column-gap:14px;padding:4px 0;font-size:13px}
 .phone-stage a:first-child{width:100%;justify-content:center;text-align:center}}
-</style></head>
+</style><style>
+.beta221{overflow-wrap:anywhere;line-height:1.55}
+.beta221 .badge{white-space:normal;letter-spacing:normal;text-transform:none;line-height:1.45}
+.beta221 .ver{min-width:0}
+.beta221 .guide221::before{display:none}
+.beta221 .guide221,.txt .beta221{padding:14px 16px;border:1px solid var(--pill-line);
+border-radius:14px;background:var(--pill-bg);color:var(--strong)}
+.beta221 a{color:var(--acc-text);text-underline-offset:3px}
+.beta221 p+p{margin-top:8px}
+.beta221 .steps221{display:flex;flex-wrap:wrap;gap:4px 18px}
+.steps221 a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}
+.beta221 .relnote{line-height:1.55}.beta221 .relnote+.relnote{margin-top:5px}</style></head>
 <body id="top">
 <a class="skip" href="#main">Ugrás a tartalomhoz</a>
 <header class="site-header">
@@ -91,12 +102,12 @@ border:1px solid var(--pill-line);list-style:none;color:var(--strong)}
   <p class="lead">A Carmeo gyakran frissül. Itt látod, mi változott az egyes verziókban – iPhone-on és Androidon egyformán.</p>
 </section>
 </div>
-<section class="wrap"><div class="wrap phone-stage">
-<a href="#v2-2-0">2.2.0 · Béta →</a>
-<a href="#v2-1-0">Korábbi béta · 2.1.0</a>
-<a href="#v2-0-0">Nyilvános kiadás · 2.0.0 (56)</a></div><ol class="rels"><li class="rel" id="v2-2-0">
+<section class="wrap"><div class="wrap phone-stage"><a class="beta221" href="#v2-2-1">2.2.1 · Béta →</a>
+<a href="#v2-2-0">Korábbi béta · 2.2.0</a>
+
+<a href="#v2-0-0">Nyilvános kiadás · 2.0.0 (56)</a></div><ol class="rels"><li class="rel beta221" id="v2-2-1"><div class="ver"><h2>2.2.1</h2><span class="badge beta">Béta</span><span class="relnote"><b>iOS</b> · A 2.2.1 (59) elérhető a külső tesztelőknek a TestFlighton.</span><span class="relnote"><b>Android</b> · A 2.2.1 (59) verziót beküldtük a Google Play zárt tesztjére. A tesztelői elérhetőségét még nem erősítették meg.</span></div><ul><li class="guide221">Próbáld ki a saját autóddal, álló helyzetben. A teszt előtt jegyezd fel a kezdőlapod elrendezését. Újranyitáskor ellenőrizd a mentett elrendezést. Ha hozzáférsz az utakhoz, az első esemény után nagy betűmérettel is próbáld ki a lejátszást és a sebességváltást.</li><li class="note221">A mai idővonal már az első esemény előtt látszik a kezdőlapon. A mai táv és az utak listájához vezető gomb egy kártyára került.</li><li class="note221">A részletekhez koppints a hatótávra. Ha két becslést látsz, bármelyiket megérintheted.</li><li class="note221">A gyorsgombokat a kezdőlap alján, a Továbbiak menüben szerkesztheted. A 2D-s autó vezérlőikonjai alapból rejtve vannak. A korábbi választásod megmarad.</li><li class="note221">A komfortprogram egyes részeit külön is összecsukhatod. A beállításaid megmaradnak.</li><li class="note221">A kezdőlap a fél fokra beállított hőmérsékletet is pontosan mutatja. A zár és a csomagtartó gombjai feliratot kaptak.</li><li class="steps221 guide221"><a href="features/trips.html#try-221">Utak és útvonalak</a><a href="features/status.html#try-221">Minden egy pillantásra</a><a href="features/smart-warm-up.html#try-221">Okos előfűtés</a><a href="features/remote-control.html#try-221">Távvezérlés</a><a href="features/alerts.html#try-221">Értesítés, ha számít</a></li></ul></li><li class="rel" id="v2-2-0">
 <div class="ver"><h2>2.2.0</h2><span class="badge beta">Béta</span>
-<span class="relnote"><b>Android</b> · A 2.2.0 (58) elérhető a Google Play zárt tesztjében.<br><b>iOS</b> · Az iOS-verziót beküldtük külső TestFlight-tesztre. Az elérhetőségét még nem erősítették meg.</span></div>
+<span class="relnote">Korábbi béta · 2.2.0 (58)</span></div>
 <ul><li class="test-guide">Próbáld ki az új kezdőlapot a saját autóddal. Frissítés előtt jegyezd fel a gyorsgombok sorrendjét, majd ellenőrizd újra. Ha van helyhozzáférésed, nézd meg a legutóbbi mérés idejét.</li><li>Rendezd át a kezdőlap kártyáit, és lapozz a gyorsgombok két oldala között.</li><li>A térképen látod, mikor mérte az autó legutóbb a helyzetét. A frissítés automatikus.</li><li>A töltési idő mellett láthatod, hogy az autó vagy a Carmeo becslését nézed.</li><li>Az ülésfűtés kikapcsolásakor külön látod a kérésedet és az utoljára mért fokozatot. A szaggatott ülésikon jelzi, ha a funkció külön nem állítható.</li><li>A Carmeo már portugáliai portugál nyelven is elérhető.</li>
 <li id="wear-220">A Wear OS zárt bétája (1000058) portugálul is használható.</li>
 <li id="climate-841"><b>Klíma be</b> · A gyorsgomb a klíma állapotát és az ismert célhőmérsékletet mutatja. Azt nem jelzi, ki indította el a klímát.</li><li id="report-845">iPhone-on a hibabejelentő „Küldés” gombja a billentyűzet fölött marad. Húzd el a tartalmat a billentyűzet bezárásához. Ne küldd el a jelentést.</li>

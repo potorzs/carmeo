@@ -71,7 +71,18 @@ border:1px solid var(--pill-line);list-style:none;color:var(--strong)}
 #v2-2-0 .test-guide::before{display:none}
 @media(max-width:620px){.phone-stage{column-gap:14px;padding:4px 0;font-size:13px}
 .phone-stage a:first-child{width:100%;justify-content:center;text-align:center}}
-</style></head>
+</style><style>
+.beta221{overflow-wrap:anywhere;line-height:1.55}
+.beta221 .badge{white-space:normal;letter-spacing:normal;text-transform:none;line-height:1.45}
+.beta221 .ver{min-width:0}
+.beta221 .guide221::before{display:none}
+.beta221 .guide221,.txt .beta221{padding:14px 16px;border:1px solid var(--pill-line);
+border-radius:14px;background:var(--pill-bg);color:var(--strong)}
+.beta221 a{color:var(--acc-text);text-underline-offset:3px}
+.beta221 p+p{margin-top:8px}
+.beta221 .steps221{display:flex;flex-wrap:wrap;gap:4px 18px}
+.steps221 a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}
+.beta221 .relnote{line-height:1.55}.beta221 .relnote+.relnote{margin-top:5px}</style></head>
 <body id="top">
 <a class="skip" href="#main">Vai al contenuto</a>
 <header class="site-header">
@@ -92,12 +103,12 @@ border:1px solid var(--pill-line);list-style:none;color:var(--strong)}
   <p class="note">L’app parla italiano dalla versione 1.9.9; le descrizioni delle versioni precedenti sono in inglese.</p>
 </section>
 </div>
-<section class="wrap"><div class="wrap phone-stage">
-<a href="#v2-2-0">2.2.0 · Beta →</a>
-<a href="#v2-1-0">Beta precedente · 2.1.0</a>
-<a href="#v2-0-0">Versione pubblica · 2.0.0 (56)</a></div><ol class="rels"><li class="rel" id="v2-2-0">
+<section class="wrap"><div class="wrap phone-stage"><a class="beta221" href="#v2-2-1">2.2.1 · Beta →</a>
+<a href="#v2-2-0">Beta precedente · 2.2.0</a>
+
+<a href="#v2-0-0">Versione pubblica · 2.0.0 (56)</a></div><ol class="rels"><li class="rel beta221" id="v2-2-1"><div class="ver"><h2>2.2.1</h2><span class="badge beta">Beta</span><span class="relnote"><b>iOS</b> · La versione 2.2.1 (59) è disponibile per i tester esterni su TestFlight.</span><span class="relnote"><b>Android</b> · Abbiamo inviato la versione 2.2.1 (59) per il test chiuso su Google Play. L’accesso per i tester non è ancora confermato.</span></div><ul><li class="guide221">Fai la prova con la tua auto parcheggiata. Prima annota la disposizione della schermata iniziale. Riapri l’app e verifica la disposizione salvata. Se hai accesso ai viaggi, dopo il primo evento ingrandisci il testo, avvia la riproduzione e cambia la velocità.</li><li class="note221">La cronologia di oggi compare nella schermata iniziale già prima del primo evento. La distanza di oggi e il pulsante per i viaggi sono nella stessa scheda.</li><li class="note221">Tocca l’autonomia per vedere i dettagli. Se vedi due stime, puoi toccare una delle due.</li><li class="note221">Modifica i comandi rapidi da Altro in fondo alla schermata iniziale. I comandi sull’auto 2D sono nascosti se non hai salvato una preferenza.</li><li class="note221">Puoi comprimere le sezioni del programma comfort senza modificare le impostazioni.</li><li class="note221">La schermata iniziale mostra anche i mezzi gradi della temperatura impostata. I pulsanti della serratura e del bagagliaio hanno etichette.</li><li class="steps221 guide221"><a href="features/trips.html#try-221">Viaggi e percorsi</a><a href="features/status.html#try-221">Lo stato a colpo d’occhio</a><a href="features/smart-warm-up.html#try-221">Preriscaldamento intelligente</a><a href="features/remote-control.html#try-221">Comandi a distanza</a><a href="features/alerts.html#try-221">Avvisi che contano</a></li></ul></li><li class="rel" id="v2-2-0">
 <div class="ver"><h2>2.2.0</h2><span class="badge beta">Beta</span>
-<span class="relnote"><b>Android</b> · La versione 2.2.0 (58) è disponibile nel test chiuso su Google Play.<br><b>iOS</b> · Abbiamo inviato la versione per iOS per i test esterni su TestFlight. La disponibilità non è ancora confermata.</span></div>
+<span class="relnote">Beta precedente · 2.2.0 (58)</span></div>
 <ul><li class="test-guide">Prova la nuova schermata iniziale con la tua auto. Annota l’ordine delle scorciatoie prima dell’aggiornamento e ricontrollalo dopo. Se hai accesso alla posizione, verifica l’ora dell’ultima rilevazione.</li><li>Riordina le schede nella schermata iniziale e scorri tra due pagine di comandi rapidi.</li><li>La mappa si aggiorna automaticamente e mostra quando è stata rilevata l’ultima posizione dell’auto.</li><li>Scopri se la stima del tempo di ricarica proviene dall’auto o da Carmeo.</li><li>Quando chiedi di spegnere il riscaldamento del sedile, la richiesta e l’ultimo livello rilevato sono indicati separatamente. Il contorno tratteggiato del sedile indica che il comando diretto non è disponibile.</li><li>Carmeo è disponibile anche in portoghese europeo.</li>
 <li id="wear-220">La beta chiusa per Wear OS (1000058) è disponibile anche in portoghese.</li>
 <li id="climate-841"><b>Climatizzatore acceso</b> · Il pulsante rapido indica lo stato del climatizzatore e la temperatura impostata, se nota. Non indica chi ha acceso il climatizzatore.</li><li id="report-845">Su iPhone il pulsante «Invia» nella segnalazione di errori resta sopra la tastiera. Trascina il contenuto per nascondere la tastiera. Non inviare la segnalazione.</li>

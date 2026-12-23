@@ -71,7 +71,18 @@ border:1px solid var(--pill-line);list-style:none;color:var(--strong)}
 #v2-2-0 .test-guide::before{display:none}
 @media(max-width:620px){.phone-stage{column-gap:14px;padding:4px 0;font-size:13px}
 .phone-stage a:first-child{width:100%;justify-content:center;text-align:center}}
-</style></head>
+</style><style>
+.beta221{overflow-wrap:anywhere;line-height:1.55}
+.beta221 .badge{white-space:normal;letter-spacing:normal;text-transform:none;line-height:1.45}
+.beta221 .ver{min-width:0}
+.beta221 .guide221::before{display:none}
+.beta221 .guide221,.txt .beta221{padding:14px 16px;border:1px solid var(--pill-line);
+border-radius:14px;background:var(--pill-bg);color:var(--strong)}
+.beta221 a{color:var(--acc-text);text-underline-offset:3px}
+.beta221 p+p{margin-top:8px}
+.beta221 .steps221{display:flex;flex-wrap:wrap;gap:4px 18px}
+.steps221 a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}
+.beta221 .relnote{line-height:1.55}.beta221 .relnote+.relnote{margin-top:5px}</style></head>
 <body id="top">
 <a class="skip" href="#main">Přejít na obsah</a>
 <header class="site-header">
@@ -92,12 +103,12 @@ border:1px solid var(--pill-line);list-style:none;color:var(--strong)}
   <p class="note">Aplikace mluví česky od verze 1.9.7; popisy starších verzí jsou v angličtině.</p>
 </section>
 </div>
-<section class="wrap"><div class="wrap phone-stage">
-<a href="#v2-2-0">2.2.0 · Beta →</a>
-<a href="#v2-1-0">Předchozí beta · 2.1.0</a>
-<a href="#v2-0-0">Veřejná verze · 2.0.0 (56)</a></div><ol class="rels"><li class="rel" id="v2-2-0">
+<section class="wrap"><div class="wrap phone-stage"><a class="beta221" href="#v2-2-1">2.2.1 · Beta →</a>
+<a href="#v2-2-0">Předchozí beta · 2.2.0</a>
+
+<a href="#v2-0-0">Veřejná verze · 2.0.0 (56)</a></div><ol class="rels"><li class="rel beta221" id="v2-2-1"><div class="ver"><h2>2.2.1</h2><span class="badge beta">Beta</span><span class="relnote"><b>iOS</b> · Verze 2.2.1 (59) je dostupná externím testerům v TestFlightu.</span><span class="relnote"><b>Android</b> · Verzi 2.2.1 (59) jsme odeslali do uzavřeného testu na Google Play. Přístup pro testery zatím nebyl potvrzen.</span></div><ul><li class="guide221">Vyzkoušej funkce s vlastním zaparkovaným autem. Nejdřív si poznamenej rozložení domovské obrazovky. Znovu otevři aplikaci a zkontroluj uložené rozložení. Pokud máš přístup k jízdám, po první události vyzkoušej přehrávání s větším písmem a změň rychlost.</li><li class="note221">Dnešní časovou osu vidíš na hlavní obrazovce už před první událostí. Dnešní vzdálenost a tlačítko seznamu jízd jsou na jedné kartě.</li><li class="note221">Klepnutím na dojezd zobrazíš podrobnosti. Pokud vidíš dva odhady, můžeš klepnout na kterýkoli z nich.</li><li class="note221">Zkratky upravíš v nabídce Další dole na hlavní obrazovce. Pokud nemáš uloženou volbu, ikony ovládání na 2D autě jsou skryté.</li><li class="note221">Jednotlivé části plánu komfortu můžeš sbalit. Nastavení zůstane zachované.</li><li class="note221">Hlavní obrazovka ukazuje nastavenou teplotu i po půl stupni. Tlačítka zámku a kufru mají popisky.</li><li class="steps221 guide221"><a href="features/trips.html#try-221">Jízdy a trasy</a><a href="features/status.html#try-221">Stav na jeden pohled</a><a href="features/smart-warm-up.html#try-221">Chytrý předehřev</a><a href="features/remote-control.html#try-221">Dálkové ovládání</a><a href="features/alerts.html#try-221">Upozornění, na kterých záleží</a></li></ul></li><li class="rel" id="v2-2-0">
 <div class="ver"><h2>2.2.0</h2><span class="badge beta">Beta</span>
-<span class="relnote"><b>Android</b> · Verze 2.2.0 (58) je dostupná v uzavřeném testu na Google Play.<br><b>iOS</b> · Verzi pro iOS jsme odeslali k externímu testování přes TestFlight. Dostupnost zatím nebyla potvrzena.</span></div>
+<span class="relnote">Předchozí beta · 2.2.0 (58)</span></div>
 <ul><li class="test-guide">Vyzkoušej novou úvodní obrazovku s vlastním autem. Před aktualizací si poznamenej pořadí zkratek a po aktualizaci ho znovu zkontroluj. Pokud máš přístup k poloze, ověř čas posledního měření.</li><li>Uspořádejte si karty na hlavní obrazovce a přejíždějte mezi dvěma stránkami zkratek.</li><li>Mapa se aktualizuje automaticky a ukazuje čas posledního určení polohy auta.</li><li>U doby nabíjení vidíte, zda ji odhadlo auto, nebo Carmeo.</li><li>Při vypínání vyhřívání sedadla vidíte požadavek odděleně od posledního zaznamenaného stupně. Přerušovaný obrys sedadla značí, že přímé ovládání není dostupné.</li><li>Carmeo je nyní k dispozici i v evropské portugalštině.</li>
 <li id="wear-220">Uzavřená beta pro Wear OS (1000058) podporuje také portugalštinu.</li>
 <li id="climate-841"><b>Klimatizace zapnutá</b> · Rychlé tlačítko ukazuje stav klimatizace a cílovou teplotu, pokud je známá. Neuvádí, kdo klimatizaci zapnul.</li><li id="report-845">Na iPhonu zůstává tlačítko „Odeslat“ v hlášení chyby nad klávesnicí. Přetažením obsahu klávesnici skryješ. Hlášení neodesílej.</li>

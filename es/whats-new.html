@@ -71,7 +71,18 @@ border:1px solid var(--pill-line);list-style:none;color:var(--strong)}
 #v2-2-0 .test-guide::before{display:none}
 @media(max-width:620px){.phone-stage{column-gap:14px;padding:4px 0;font-size:13px}
 .phone-stage a:first-child{width:100%;justify-content:center;text-align:center}}
-</style></head>
+</style><style>
+.beta221{overflow-wrap:anywhere;line-height:1.55}
+.beta221 .badge{white-space:normal;letter-spacing:normal;text-transform:none;line-height:1.45}
+.beta221 .ver{min-width:0}
+.beta221 .guide221::before{display:none}
+.beta221 .guide221,.txt .beta221{padding:14px 16px;border:1px solid var(--pill-line);
+border-radius:14px;background:var(--pill-bg);color:var(--strong)}
+.beta221 a{color:var(--acc-text);text-underline-offset:3px}
+.beta221 p+p{margin-top:8px}
+.beta221 .steps221{display:flex;flex-wrap:wrap;gap:4px 18px}
+.steps221 a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}
+.beta221 .relnote{line-height:1.55}.beta221 .relnote+.relnote{margin-top:5px}</style></head>
 <body id="top">
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="site-header">
@@ -92,12 +103,12 @@ border:1px solid var(--pill-line);list-style:none;color:var(--strong)}
   <p class="note">Carmeo 1.8.6: ya en español.</p>
 </section>
 </div>
-<section class="wrap"><div class="wrap phone-stage">
-<a href="#v2-2-0">2.2.0 · Beta →</a>
-<a href="#v2-1-0">Beta anterior · 2.1.0</a>
-<a href="#v2-0-0">Versión pública · 2.0.0 (56)</a></div><ol class="rels"><li class="rel" id="v2-2-0">
+<section class="wrap"><div class="wrap phone-stage"><a class="beta221" href="#v2-2-1">2.2.1 · Beta →</a>
+<a href="#v2-2-0">Beta anterior · 2.2.0</a>
+
+<a href="#v2-0-0">Versión pública · 2.0.0 (56)</a></div><ol class="rels"><li class="rel beta221" id="v2-2-1"><div class="ver"><h2>2.2.1</h2><span class="badge beta">Beta</span><span class="relnote"><b>iOS</b> · La versión 2.2.1 (59) está disponible para los participantes externos en TestFlight.</span><span class="relnote"><b>Android</b> · Hemos enviado la versión 2.2.1 (59) a la prueba cerrada de Google Play. Aún no se ha confirmado el acceso para los participantes.</span></div><ul><li class="guide221">Haz la prueba con tu propio coche mientras está aparcado. Anota primero la disposición de la pantalla de inicio. Vuelve a abrir la app y comprueba la disposición guardada. Si tienes acceso a los viajes, tras el primer evento prueba la reproducción y cambia la velocidad con el texto ampliado.</li><li class="note221">La cronología de hoy aparece en Inicio antes del primer evento. La distancia de hoy y el acceso a los viajes comparten tarjeta.</li><li class="note221">Toca la autonomía para ver los detalles. Si hay dos estimaciones, puedes tocar cualquiera de ellas.</li><li class="note221">Edita los accesos rápidos desde Más, al final de Inicio. Los controles del coche en 2D se ocultan por defecto si no has guardado una preferencia.</li><li class="note221">Puedes plegar cada sección del programa de confort sin cambiar los ajustes.</li><li class="note221">Inicio muestra la temperatura seleccionada con precisión de medio grado. Los botones de cierre y del maletero tienen etiquetas.</li><li class="steps221 guide221"><a href="features/trips.html#try-221">Viajes y rutas</a><a href="features/status.html#try-221">Estado de un vistazo</a><a href="features/smart-warm-up.html#try-221">Preclimatización inteligente</a><a href="features/remote-control.html#try-221">Control remoto</a><a href="features/alerts.html#try-221">Avisos que importan</a></li></ul></li><li class="rel" id="v2-2-0">
 <div class="ver"><h2>2.2.0</h2><span class="badge beta">Beta</span>
-<span class="relnote"><b>Android</b> · La versión 2.2.0 (58) está disponible en la prueba cerrada de Google Play.<br><b>iOS</b> · Hemos enviado la versión de iOS para pruebas externas en TestFlight. Su disponibilidad aún no está confirmada.</span></div>
+<span class="relnote">Beta anterior · 2.2.0 (58)</span></div>
 <ul><li class="test-guide">Prueba la nueva pantalla de inicio con tu propio coche. Anota el orden de los accesos directos antes de actualizar y compruébalo después. Si tienes acceso a la ubicación, revisa la hora de la última lectura.</li><li>Reordena las tarjetas de inicio y desliza el dedo entre dos páginas de accesos directos.</li><li>El mapa muestra la hora de la última ubicación del coche y se actualiza automáticamente.</li><li>Consulta si el tiempo de carga lo ha estimado el coche o Carmeo.</li><li>Al pedir que se apague la calefacción del asiento, verás la solicitud y el último nivel registrado por separado. Un icono de asiento con línea discontinua indica que no hay control directo.</li><li>Carmeo ya está disponible en portugués de Portugal.</li>
 <li id="wear-220">La beta cerrada de Wear OS (1000058) también está disponible en portugués.</li>
 <li id="climate-841"><b>Climatización activa</b> · El acceso rápido muestra el estado de la climatización y la temperatura objetivo si se conoce. No indica quién activó la climatización.</li><li id="report-845">En el iPhone, el botón «Enviar» del informe de errores permanece encima del teclado. Arrastra el contenido para ocultar el teclado. No envíes el informe.</li>

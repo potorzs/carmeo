@@ -69,7 +69,18 @@ border:1px solid var(--pill-line);list-style:none;color:var(--strong)}
 #v2-2-0 .test-guide::before{display:none}
 @media(max-width:620px){.phone-stage{column-gap:14px;padding:4px 0;font-size:13px}
 .phone-stage a:first-child{width:100%;justify-content:center;text-align:center}}
-</style></head>
+</style><style>
+.beta221{overflow-wrap:anywhere;line-height:1.55}
+.beta221 .badge{white-space:normal;letter-spacing:normal;text-transform:none;line-height:1.45}
+.beta221 .ver{min-width:0}
+.beta221 .guide221::before{display:none}
+.beta221 .guide221,.txt .beta221{padding:14px 16px;border:1px solid var(--pill-line);
+border-radius:14px;background:var(--pill-bg);color:var(--strong)}
+.beta221 a{color:var(--acc-text);text-underline-offset:3px}
+.beta221 p+p{margin-top:8px}
+.beta221 .steps221{display:flex;flex-wrap:wrap;gap:4px 18px}
+.steps221 a{display:inline-flex;align-items:center;min-height:44px;max-width:100%}
+.beta221 .relnote{line-height:1.55}.beta221 .relnote+.relnote{margin-top:5px}</style></head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
@@ -89,12 +100,12 @@ border:1px solid var(--pill-line);list-style:none;color:var(--strong)}
   <p class="lead">Carmeo is updated often. This is what changed in each version – on iPhone and Android alike.</p>
 </section>
 </div>
-<section class="wrap"><div class="wrap phone-stage">
-<a href="#v2-2-0">2.2.0 · Beta →</a>
-<a href="#v2-1-0">Previous beta · 2.1.0</a>
-<a href="#v2-0-0">Public release · 2.0.0 (56)</a></div><ol class="rels"><li class="rel" id="v2-2-0">
+<section class="wrap"><div class="wrap phone-stage"><a class="beta221" href="#v2-2-1">2.2.1 · Beta →</a>
+<a href="#v2-2-0">Previous beta · 2.2.0</a>
+
+<a href="#v2-0-0">Public release · 2.0.0 (56)</a></div><ol class="rels"><li class="rel beta221" id="v2-2-1"><div class="ver"><h2>2.2.1</h2><span class="badge beta">Beta</span><span class="relnote"><b>iOS</b> · Version 2.2.1 (59) is available to external testers on TestFlight.</span><span class="relnote"><b>Android</b> · Version 2.2.1 (59) has been submitted for closed testing on Google Play. Availability for testers is not yet confirmed.</span></div><ul><li class="guide221">Try this with your own car while parked. Note your Home layout before testing. Reopen the app and check your saved layout. If you have trip access, try playback and change the speed after the first event with larger text enabled.</li><li class="note221">Home shows today’s timeline even before the first event. Today’s distance and the link to your trips share one card.</li><li class="note221">Tap a range estimate to see the details. If you see two estimates, either one opens the details.</li><li class="note221">Scroll to More at the bottom of Home to edit shortcuts. Controls on the 2D car are hidden by default unless you saved a preference.</li><li class="note221">Collapse sections of your workday comfort schedule without changing your settings.</li><li class="note221">Home now shows half-degree climate targets. The lock and boot buttons have text labels.</li><li class="steps221 guide221"><a href="features/trips.html#try-221">Trips and routes</a><a href="features/status.html#try-221">Status at a glance</a><a href="features/smart-warm-up.html#try-221">Smart warm-up</a><a href="features/remote-control.html#try-221">Remote control</a><a href="features/alerts.html#try-221">Alerts that matter</a></li></ul></li><li class="rel" id="v2-2-0">
 <div class="ver"><h2>2.2.0</h2><span class="badge beta">Beta</span>
-<span class="relnote"><b>Android</b> · Version 2.2.0 (58) is available in the closed Google Play test.<br><b>iOS</b> · The iOS build has been submitted for external TestFlight testing. Availability is not yet confirmed.</span></div>
+<span class="relnote">Previous beta · 2.2.0 (58)</span></div>
 <ul><li class="test-guide">Try the new Home screen with your own car. Note the order of your shortcuts before updating and check it again afterwards. If you have location access, check the time of the last reading.</li><li>Rearrange the cards on Home and swipe between two pages of shortcuts.</li><li>The map shows the time of the last location reading. Updates are automatic.</li><li>See whether a charging time estimate comes from your car or from Carmeo.</li><li>When you ask to turn off seat heating, you can see the request separately from the last reported setting. A dashed seat icon means direct control is unavailable.</li><li>Carmeo is now available in Portuguese for Portugal.</li>
 <li id="wear-220">The closed Wear OS beta (1000058) also supports Portuguese.</li>
 <li id="climate-841"><b>Climate on</b> · The shortcut shows the climate status and the target temperature when known. It does not say who started the climate system.</li><li id="report-845">On iPhone, the “Send” button in the bug report stays above the keyboard. Drag the content to dismiss the keyboard. Leave the report unsent.</li>
