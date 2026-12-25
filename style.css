@@ -57,3 +57,4 @@ html[data-theme=light]{--bg:#F3F8F9;--card:#FFFFFF;--line:#D3E2E6;--text:#0A1E25
 .themebtn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .themebtn .sun,html[data-theme=light] .themebtn .moon{display:none}
 html[data-theme=light] .themebtn .sun{display:block}
+@media(max-width:360px){header{gap:10px}h1{font-size:26px;min-width:0;overflow-wrap:break-word;hyphens:auto}main,p,li{overflow-wrap:break-word}}

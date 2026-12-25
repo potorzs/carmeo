@@ -9,58 +9,72 @@
 <meta name="color-scheme" content="dark light">
 <script>(function(d){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';d.setAttribute('data-theme',t);var m=document.querySelector('meta[name=theme-color]');if(m&&t==='light')m.content='#BFEAEF'})(document.documentElement)</script>
 <link rel="icon" href="/icon.png">
-<link rel="stylesheet" href="/assets/css/site.css?v=14fa497a">
-</head>
+<link rel="stylesheet" href="/assets/css/site.css?v=231ccecb">
+<style>.nf-l{display:flex;flex-direction:column;align-items:center;gap:inherit}.nf-l[hidden]{display:none}</style></head>
 <body>
 <main class="hero-bg nf">
   <a class="brand" href="/"><img src="/icon.png" alt="" width="40" height="40">Carmeo</a>
+<div class="nf-l" data-l="en">
   <h1>This page does not exist.</h1>
   <p>The link may be old. The home page has everything.</p>
   <a class="btn btn-primary" href="/">Go to the home page</a>
-  <hr>
+</div>
+<div class="nf-l" data-l="hu" hidden>
   <h1 lang="hu">Ez az oldal nem létezik.</h1>
   <p lang="hu">Lehet, hogy régi a link. A kezdőlapon minden megvan.</p>
-  <a class="btn btn-ghost" href="/hu/" lang="hu">Tovább a kezdőlapra</a>
-  <hr>
+  <a class="btn btn-primary" href="/hu/" lang="hu">Tovább a kezdőlapra</a>
+</div>
+<div class="nf-l" data-l="ro" hidden>
   <h1 lang="ro">Această pagină nu există.</h1>
   <p lang="ro">Linkul poate fi vechi. Pagina principală are tot.</p>
-  <a class="btn btn-ghost" href="/ro/" lang="ro">Mergi la pagina principală</a>
-  <hr>
+  <a class="btn btn-primary" href="/ro/" lang="ro">Mergi la pagina principală</a>
+</div>
+<div class="nf-l" data-l="es" hidden>
   <h1 lang="es">Esta página no existe.</h1>
   <p lang="es">Puede que el enlace sea antiguo. En la página de inicio está todo.</p>
-  <a class="btn btn-ghost" href="/es/" lang="es">Ir a la página de inicio</a>
-  <hr>
+  <a class="btn btn-primary" href="/es/" lang="es">Ir a la página de inicio</a>
+</div>
+<div class="nf-l" data-l="pl" hidden>
   <h1 lang="pl">Ta strona nie istnieje.</h1>
   <p lang="pl">Link może być nieaktualny. Na stronie głównej znajdziesz wszystko.</p>
-  <a class="btn btn-ghost" href="/pl/" lang="pl">Przejdź do strony głównej</a>
-  <hr>
+  <a class="btn btn-primary" href="/pl/" lang="pl">Przejdź do strony głównej</a>
+</div>
+<div class="nf-l" data-l="de" hidden>
   <h1 lang="de">Diese Seite gibt es nicht.</h1>
   <p lang="de">Der Link ist vielleicht alt. Auf der Startseite findest du alles.</p>
-  <a class="btn btn-ghost" href="/de/" lang="de">Zur Startseite</a>
-  <hr>
+  <a class="btn btn-primary" href="/de/" lang="de">Zur Startseite</a>
+</div>
+<div class="nf-l" data-l="cs" hidden>
   <h1 lang="cs">Tato stránka neexistuje.</h1>
   <p lang="cs">Odkaz je možná starý. Na úvodní stránce najdeš vše.</p>
-  <a class="btn btn-ghost" href="/cs/" lang="cs">Na úvodní stránku</a>
-  <hr>
+  <a class="btn btn-primary" href="/cs/" lang="cs">Na úvodní stránku</a>
+</div>
+<div class="nf-l" data-l="sk" hidden>
   <h1 lang="sk">Táto stránka neexistuje.</h1>
   <p lang="sk">Odkaz je možno starý. Na úvodnej stránke nájdeš všetko.</p>
-  <a class="btn btn-ghost" href="/sk/" lang="sk">Na úvodnú stránku</a>
-  <hr>
+  <a class="btn btn-primary" href="/sk/" lang="sk">Na úvodnú stránku</a>
+</div>
+<div class="nf-l" data-l="it" hidden>
   <h1 lang="it">Questa pagina non esiste.</h1>
   <p lang="it">Il link potrebbe essere vecchio. Nella pagina iniziale trovi tutto.</p>
-  <a class="btn btn-ghost" href="/it/" lang="it">Vai alla pagina iniziale</a>
-  <hr>
+  <a class="btn btn-primary" href="/it/" lang="it">Vai alla pagina iniziale</a>
+</div>
+<div class="nf-l" data-l="fr" hidden>
   <h1 lang="fr">Cette page n’existe pas.</h1>
   <p lang="fr">Le lien est peut-être ancien. La page d’accueil contient tout.</p>
-  <a class="btn btn-ghost" href="/fr/" lang="fr">Aller à l’accueil</a>
-  <hr>
+  <a class="btn btn-primary" href="/fr/" lang="fr">Aller à l’accueil</a>
+</div>
+<div class="nf-l" data-l="nl" hidden>
   <h1 lang="nl">Deze pagina bestaat niet.</h1>
   <p lang="nl">De link is misschien oud. Op de startpagina vind je alles.</p>
-  <a class="btn btn-ghost" href="/nl/" lang="nl">Naar de startpagina</a>
-  <hr>
+  <a class="btn btn-primary" href="/nl/" lang="nl">Naar de startpagina</a>
+</div>
+<div class="nf-l" data-l="pt" hidden>
   <h1 lang="pt-PT">Esta página não existe.</h1>
   <p lang="pt-PT">A ligação pode estar desatualizada. Encontras tudo na página inicial.</p>
-  <a class="btn btn-ghost" href="/pt/" lang="pt-PT">Ir para a página inicial</a>
+  <a class="btn btn-primary" href="/pt/" lang="pt-PT">Ir para a página inicial</a>
+</div>
 </main>
+<script>(function(){var c=location.pathname.split("/")[1],o=document.querySelectorAll(".nf-l"),p=[c],i,k,h;try{p.push(localStorage.getItem("lang"))}catch(e){}p=p.concat(navigator.languages||[navigator.language||""]);for(i=0;i<p.length;i++){k=String(p[i]||"").slice(0,2).toLowerCase();if(i===0&&c.length!==2)continue;h=document.querySelector('.nf-l[data-l="'+k+'"]');if(h){[].forEach.call(o,function(x){x.hidden=x!==h});document.documentElement.lang=k==="pt"?"pt-PT":k;document.title=h.querySelector("h1").textContent.replace(/\.$/,"")+" – Carmeo";break}}})()</script>
 </body>
 </html>
