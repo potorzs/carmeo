@@ -683,3 +683,64 @@ html[data-theme=light] .themebtn .sun{display:block}
 .tlink a,.dl .tlink a{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0 6px;min-height:44px;font-size:17px;font-weight:600}
 .f-hero .acts .arrow{min-height:44px;font-size:17px}
 .v2-text .badge{margin-right:8px}
+
+/* 2026-12-27: numbers, car picker, maker, community, footer columns, QR and the phone download bar */
+.nums{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--band)}
+.nums dl{margin:0 auto;display:flex;justify-content:center;gap:24px 96px;padding-top:30px;padding-bottom:30px}
+.nums dl>div{display:flex;justify-content:flex-end;flex-direction:column-reverse;text-align:center}
+.nums dd{margin:0;font:700 40px/1.1 var(--head);letter-spacing:-.02em;color:var(--text)}
+.nums dt{color:var(--sub);font-size:15px;margin-top:4px}
+.carpick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:start}
+.carpick .sub{margin-top:14px;color:var(--sub)}
+.picks{margin-top:28px;display:grid;gap:14px}
+.brand-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.brand-row>span{flex:0 0 68px;color:var(--mute);font-size:15px;font-weight:600}
+.chip2{font:600 16px/1.2 Inter,system-ui,sans-serif;min-height:44px;padding:10px 16px;border-radius:12px;border:1px solid var(--ghost-line);background:none;color:var(--text);cursor:pointer}
+.chip2:hover{border-color:var(--hi-line)}
+.chip2[aria-pressed=true]{background:var(--hi);border-color:var(--acc)}
+.panels{background:var(--card);border:1px solid var(--card-line);border-radius:24px;padding:32px}
+.js .carpanel{display:none}.js .carpanel.on{display:block}
+.carpanel h3{font-size:26px}
+.carpanel>p{margin-top:12px;color:var(--sub)}
+.carpanel ul{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px}
+.carpanel li{display:flex;gap:10px;line-height:1.35}
+.carpanel li svg{flex-shrink:0;margin-top:1px;color:var(--acc-text)}
+.carpanel li small{display:block;color:var(--mute);font-size:13px}
+.carpanel li.d svg,.carpanel li.n svg,.carpanel li.n{color:var(--mute)}
+.panels .fine{margin-top:22px;padding-top:16px;border-top:1px solid var(--card-line);color:var(--mute);font-size:14px}
+#maker{padding-bottom:96px}
+.maker{display:flex;gap:32px;align-items:center;padding:40px 48px;border-radius:24px;border:1px solid var(--hi-line);background:var(--hi)}
+.maker img{border-radius:18px;flex-shrink:0}
+.maker h2{font-size:32px;line-height:1.15}
+.maker p{margin-top:12px;color:var(--soft);max-width:760px}
+.maker .sig{font-weight:600;color:var(--text)}
+.dl .cta .qr{display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--sub)}
+@media (min-width:1001px){.dl .cta{flex-wrap:nowrap}.dl .cta>div:first-child{flex:1 1 0;min-width:0}.dl .cta .badges{flex:0 0 auto;flex-wrap:nowrap}.dl .cta .qr{flex:0 0 auto}}
+.qr span{display:block;width:112px;background:#fff;border-radius:12px;overflow:hidden}.qr svg{display:block;width:100%;height:auto}.qr small{font-size:13px}
+@media (max-width:1000px),(pointer:coarse){.dl .cta .qr{display:none}}
+#testers>.h2{margin-bottom:24px}
+#testers .top h3{font-size:26px}#testers .way h4{font:600 19px/1.3 var(--head);margin:0}
+.com{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.comcard{display:flex;flex-direction:column;padding:26px;border-radius:20px;background:var(--card);border:1px solid var(--card-line)}
+.comcard h3{font-size:21px}.comcard p{margin:8px 0 20px;color:var(--sub);font-size:16px}.comcard .btns{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
+.comcard .btn{padding:10px 16px}
+.site-footer.v3 .cols{display:grid;grid-template-columns:1.7fr 3fr;gap:32px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.site-footer.v3 .who2 p{margin:12px 0 4px;max-width:280px}.site-footer.v3 .who2>a{display:inline-flex;min-height:44px;align-items:center;color:var(--soft)}
+.site-footer.v3 nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.com.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.site-footer.v3 h2{font-size:15px;color:var(--text);margin-bottom:6px}
+.site-footer.v3 ul{list-style:none;margin:0;padding:0}.site-footer.v3 li a{display:inline-flex;align-items:center;min-height:36px;color:var(--soft);text-decoration:none}.site-footer.v3 li a:hover{text-decoration:underline}
+.getbar{display:none}
+@media (max-width:760px){
+ .nums dl{gap:12px;justify-content:space-between;padding-top:22px;padding-bottom:22px}.nums dl>div{flex:1}.nums dd{font-size:28px}.nums dt{font-size:13px}
+ .carpick{grid-template-columns:minmax(0,1fr);gap:24px}.brand-row{gap:8px}.brand-row>span{flex:0 0 100%}.brand-row>span:empty{display:none}.chip2{padding:10px 13px}
+ .panels{padding:22px 18px;border-radius:20px}.carpanel ul{gap:12px 14px;font-size:15px}
+ #maker{padding-bottom:56px}.maker{flex-direction:column;align-items:flex-start;gap:18px;padding:26px 20px}.maker h2{font-size:26px}
+ .com,.com.n2{grid-template-columns:minmax(0,1fr);gap:12px}.comcard{padding:20px}
+ .site-footer.v3 .cols{grid-template-columns:minmax(0,1fr);gap:24px}.site-footer.v3 nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.site-footer.v3 li a{min-height:44px}
+ body:has(.getbar) .site-footer.v3{padding-bottom:72px}
+ .getbar:not([hidden]){display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--pop);border-top:1px solid var(--ctl-line);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+ .getbar.on{transform:none;visibility:visible}.getbar small{color:var(--sub);margin-left:6px}
+}
+@media (prefers-reduced-motion:reduce){.getbar{transition:none!important}}
+.carpanel li span{min-width:0;overflow-wrap:anywhere;hyphens:auto}
