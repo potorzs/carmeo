@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Delete your account – Carmeo</title>
-<meta name="description" content="How to delete your Carmeo account and all its data – in the app or by e-mail. In English, Hungarian, Spanish, German, Czech, Slovak, Italian, French and Dutch.">
+<meta name="description" content="How to delete your Carmeo account or a single trip, and which data is retained.">
 <link rel="canonical" href="https://getcarmeo.app/delete-account.html">
 <meta name="color-scheme" content="dark light">
 <script>(function(d){d.className='js';var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';d.setAttribute('data-theme',t)})(document.documentElement)</script>
@@ -12,167 +12,193 @@
 </head>
 <body>
 <main>
-<header><img src="icon.png" alt="Carmeo"><h1>Delete your Carmeo account</h1><button type="button" class="themebtn" aria-pressed="false" aria-label="Light mode" title="Light mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
+<header><img src="icon.png" alt="Carmeo" width="52" height="52"><h1>Delete your Carmeo account</h1><button type="button" class="themebtn" aria-pressed="false" aria-label="Light mode" title="Light mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
 <p class="muted">Carmeo · developer: Zsolt Pótor</p>
-<p class="lang"><a href="#en">English</a> · <a href="#hu">Magyar</a> · <a href="#es">Español</a> · <a href="#de">Deutsch</a> · <a href="#cs">Čeština</a> · <a href="#sk">Slovenčina</a> · <a href="#it">Italiano</a> · <a href="#fr">Français</a> · <a href="#nl">Nederlands</a></p>
+<p class="lang"><a href="#hu" lang="hu">Magyar</a> · <a href="#en" lang="en">English</a> · <a href="#ro" lang="ro">Română</a> · <a href="#es" lang="es">Español</a> · <a href="#pl" lang="pl">Polski</a> · <a href="#de" lang="de">Deutsch</a> · <a href="#cs" lang="cs">Čeština</a> · <a href="#sk" lang="sk">Slovenčina</a> · <a href="#it" lang="it">Italiano</a> · <a href="#fr" lang="fr">Français</a> · <a href="#nl" lang="nl">Nederlands</a> · <a href="#pt" lang="pt-PT">Português</a></p>
 
-<section id="en">
-<h2>In the app (immediate)</h2>
+<section id="en" lang="en"><p><a href="#trip-en">Delete one trip and keep your account</a></p>
+<h2>Delete your account in the app</h2>
 <ol>
 <li>Open Carmeo and sign in.</li>
 <li>Go to <strong>Settings → Account → Delete account</strong>.</li>
 <li>Type <code>DELETE</code> to confirm. If you signed up with Apple, confirm with Apple once more.</li>
 </ol>
-<p>Optional, before deleting: <strong>Settings → Security and privacy → Location and your data → Export my data</strong> gives you a copy of all your data.</p>
+<p>Optional, before deleting: <strong>Settings → Security and privacy → Location and your data → Export my data</strong> gives you a copy of your account data. Local trip drafts are excluded.</p>
 
 <h2>Without the app</h2>
 <p>Send an e-mail from the address of your Carmeo account to <a href="mailto:support@getcarmeo.app?subject=Delete%20my%20Carmeo%20account">support@getcarmeo.app</a> with the subject <em>Delete my Carmeo account</em>. We delete the account within 30 days (usually within a few days) and confirm it by e-mail.</p>
 
 <h2>What is deleted</h2>
-<p>Everything linked to the account, at once: your account (e-mail, name), the connection to your Chery account (encrypted session and PIN), your cars and their status history, trips, charging and refuelling logs, timeline, notifications, places, settings and the tokens of your devices. Nothing is kept.</p>
-<p>Only these remain for a short time: server logs (no VIN, logins masked) for up to 30 days, and database backups of our provider for up to 7 days; they are deleted automatically. Your Chery account itself is not affected – it belongs to Chery.</p>
+<p>Your account (e-mail, name), the connection to your Chery account (encrypted session and PIN), your cars and their status history, trips, charging and refuelling logs, timeline, notifications, places, settings and the tokens of your devices.</p>
+<p>When you delete your account, the app also starts removing local trip drafts. Deletion of some data may be delayed on a locked device or an offline watch. Logs and backups have separate retention periods.</p><p>We keep server logs for up to 30 days. They contain no VIN, and login details are masked. <span id="backups-en">Daily backups from the last 7 days are available to restore the database. We do not know exactly when all copies are permanently deleted.</span> Your Chery account itself is not affected – it belongs to Chery.</p>
 <p>Details: <a href="privacy.html">Privacy Policy</a>.</p>
-</section>
+<h2 id="trip-en">Delete one trip and keep your account</h2><p>As the car owner, open the trip in your trip list. At the bottom of the trip details, select the action below and confirm.</p><p><strong>Trips → Delete trip → Delete</strong></p><p>The trip and its route are deleted for good; the odometer and the battery data stay. It cannot be undone.</p></section>
 
-<section id="hu">
+<section id="hu" lang="hu"><p><a href="#trip-hu">Egy út törlése a fiók megtartásával</a></p>
 <h2>Fiók törlése (magyar)</h2>
-<p><strong>Az appban, azonnal:</strong> Carmeo → <strong>Beállítások → Fiók → Fiók törlése</strong> → írd be: <code>TÖRLÉS</code> (Apple-lel regisztrált fióknál még egyszer meg kell erősíteni az Apple-lel). Előtte a <strong>Beállítások → Biztonság és adatvédelem → Helyadatok és adataid → Adataim exportálása</strong> gombbal lementheted az adataidat.</p>
+<p><strong>Az appban:</strong> Carmeo → <strong>Beállítások → Fiók → Fiók törlése</strong> → írd be: <code>TÖRLÉS</code> (Apple-lel regisztrált fióknál még egyszer meg kell erősíteni az Apple-lel). Előtte a <strong>Beállítások → Biztonság és adatvédelem → Helyadatok és adataid → Adataim exportálása</strong> gombbal lementheted az adataidat.</p>
 <p><strong>App nélkül:</strong> írj a Carmeo-fiókod e-mail-címéről a <a href="mailto:support@getcarmeo.app?subject=Delete%20my%20Carmeo%20account">support@getcarmeo.app</a> címre „Delete my Carmeo account” tárggyal. 30 napon belül (általában néhány nap alatt) töröljük, és e-mailben visszaigazoljuk.</p>
-<p><strong>Mi törlődik:</strong> minden, ami a fiókhoz tartozik, azonnal – a fiók, a Chery-kapcsolat (titkosított munkamenet és PIN), az autók és az állapotelőzmények, utak, töltés- és tankolásnapló, idővonal, értesítések, helyek, beállítások, az eszközök tokenjei. Rövid ideig csak a szervernapló (legfeljebb 30 nap, VIN nélkül) és a szolgáltató adatbázis-mentése (legfeljebb 7 nap) marad meg, ezek maguktól törlődnek. A Chery-fiókodat ez nem érinti.</p>
-</section>
+<p><strong>Mi törlődik:</strong> a fiók, a Chery-kapcsolat (titkosított munkamenet és PIN), az autók és az állapotelőzmények, utak, töltés- és tankolásnapló, idővonal, értesítések, helyek, beállítások, az eszközök tokenjei.</p><p>A fiók törlésekor az alkalmazás elindítja a helyi útpiszkozatok törlését is. A zárolt készüléken vagy a kapcsolaton kívüli órán egyes adatok törlése késhet. A naplókra és a biztonsági mentésekre külön megőrzési idők vonatkoznak.</p><p>A szervernaplót VIN nélkül legfeljebb 30 napig őrizzük. <span id="backups-hu">Az adatbázis visszaállításához az elmúlt 7 nap napi biztonsági mentései érhetők el. Az összes másolat végleges törlésének pontos időpontja nem ismert.</span> A Chery-fiókodat ez nem érinti.</p>
+<h2 id="trip-hu">Egy út törlése a fiók megtartásával</h2><p>Az autó tulajdonosaként nyisd meg a törölni kívánt utat az Utak listájában. Az út adatlapjának alján válaszd ezt a gombot, majd erősítsd meg a törlést.</p><p><strong>Utak → Út törlése → Törlés</strong></p><p>Az út és az útvonala véglegesen törlődik; a km-óra és az akku-adatok megmaradnak. Nem vonható vissza.</p><p><a href="hu/privacy.html">Adatvédelem</a></p></section>
 
-<section id="es" lang="es">
+<section id="ro" lang="ro"><p><a href="#trip-ro">Șterge o călătorie fără să ștergi contul</a></p><h2>Ștergere cont</h2>
+<h3>În aplicație</h3><p>Înainte de ștergere poți exporta datele contului. <strong>Setări → Securitate și confidențialitate → Locația și datele tale → Exportă datele mele</strong></p><p>Setări → Cont → Ștergere cont</p>
+<p>Pentru confirmare, introdu <code>STERGE</code>. Dacă te-ai înscris cu Apple, confirmă din nou cu Apple.</p>
+<h3>Fără aplicație</h3><p>Scrie de la adresa contului tău Carmeo la <a href="mailto:support@getcarmeo.app?subject=Delete%20my%20Carmeo%20account">support@getcarmeo.app</a>. Folosește subiectul „Delete my Carmeo account”. Ștergem contul în cel mult 30 de zile și confirmăm prin e-mail.</p><p>Ștergem contul, conexiunea cu serviciul producătorului, istoricul mașinilor, călătoriile, încărcările, alimentările, cronologia, notificările, locurile, setările și tokenurile dispozitivelor. Contul de la producător nu este afectat.</p><p>Când îți ștergi contul, aplicația începe și ștergerea schițelor locale de călătorie. Pe un dispozitiv blocat sau pe un ceas offline, ștergerea anumitor date poate întârzia. Jurnalele și copiile de siguranță au perioade de păstrare distincte.</p><p>Jurnalele serverului se păstrează până la 30 de zile. <span id="backups-ro">Pentru restaurarea bazei de date sunt disponibile copiile de siguranță zilnice din ultimele 7 zile. Nu știm exact când sunt șterse definitiv toate copiile.</span></p><h2 id="trip-ro">Șterge o călătorie fără să ștergi contul</h2><p>Ca proprietar al mașinii, deschide călătoria din listă. La finalul detaliilor, alege acțiunea de mai jos și confirmă.</p><p><strong>Călătorii → Șterge călătoria → Șterge</strong></p><p>Călătoria și traseul ei se șterg definitiv; datele de kilometraj și baterie rămân. Nu se poate anula.</p><p><a href="ro/privacy.html">Confidențialitate</a></p></section>
+
+<section id="es" lang="es"><p><a href="#trip-es">Eliminar un viaje sin borrar la cuenta</a></p>
 <h2>Eliminar tu cuenta de Carmeo (español)</h2>
-<h3>En la app (al momento)</h3>
+<h3>En la app</h3>
 <ol>
 <li>Abre Carmeo e inicia sesión.</li>
 <li>Ve a <strong>Ajustes → Cuenta → Eliminar la cuenta</strong>.</li>
 <li>Escribe <code>ELIMINAR</code> para confirmar. Si te registraste con Apple, confírmalo una vez más con Apple.</li>
 </ol>
-<p>Opcional, antes de eliminarla: <strong>Ajustes → Seguridad y privacidad → Ubicación y tus datos → Exportar mis datos</strong> te da una copia de todos tus datos.</p>
+<p>Opcional, antes de eliminarla: <strong>Ajustes → Seguridad y privacidad → Ubicación y tus datos → Exportar mis datos</strong> te da una copia de los datos de tu cuenta. Los borradores locales de viajes no se incluyen.</p>
 
 <h3>Sin la app</h3>
 <p>Envía un correo desde la dirección de tu cuenta de Carmeo a <a href="mailto:support@getcarmeo.app?subject=Eliminar%20mi%20cuenta%20de%20Carmeo">support@getcarmeo.app</a> con el asunto <em>Eliminar mi cuenta de Carmeo</em>. Eliminamos la cuenta en un plazo de 30 días (normalmente en pocos días) y te lo confirmamos por correo.</p>
 
 <h3>Qué se elimina</h3>
-<p>Todo lo vinculado a la cuenta, al momento: tu cuenta (correo, nombre), la conexión con tu cuenta de Chery u OMODA | JAECOO (sesión cifrada y PIN), tus coches y su historial de estado, los viajes, los registros de cargas y repostajes, la cronología, las notificaciones, los lugares, los ajustes y los tokens de tus dispositivos. No se guarda nada.</p>
-<p>Solo esto se conserva durante poco tiempo: los registros del servidor (sin VIN, usuarios enmascarados) hasta 30 días, y las copias de seguridad de la base de datos de nuestro proveedor hasta 7 días; se borran automáticamente. Tu cuenta de Chery u OMODA | JAECOO no se ve afectada – pertenece al fabricante.</p>
-<p>Más información: <a href="privacy.html#es">Política de privacidad</a>.</p>
-</section>
+<p>Tu cuenta (correo, nombre), la conexión con tu cuenta de Chery u OMODA | JAECOO (sesión cifrada y PIN), tus coches y su historial de estado, los viajes, los registros de cargas y repostajes, la cronología, las notificaciones, los lugares, los ajustes y los tokens de tus dispositivos.</p>
+<p>Al eliminar tu cuenta, la app también empieza a borrar los borradores locales de viajes. El borrado de algunos datos puede retrasarse en un dispositivo bloqueado o un reloj sin conexión. Los registros y las copias de seguridad tienen plazos de conservación propios.</p><p>Conservamos los registros del servidor hasta 30 días, sin el VIN y con los nombres de usuario ocultos. <span id="backups-es">Para restaurar la base de datos disponemos de las copias de seguridad diarias de los últimos 7 días. No sabemos con exactitud cuándo se eliminan definitivamente todas las copias.</span> Tu cuenta de Chery u OMODA | JAECOO no se ve afectada – pertenece al fabricante.</p>
+<p>Más información: <a href="es/privacy.html">Política de privacidad</a>.</p>
+<h2 id="trip-es">Eliminar un viaje sin borrar la cuenta</h2><p>Como propietario del coche, abre el viaje en la lista. Al final de los detalles del viaje, elige la acción que se indica a continuación y confirma.</p><p><strong>Viajes → Eliminar viaje → Eliminar</strong></p><p>El viaje y su ruta se eliminan para siempre; los datos del cuentakilómetros y de la batería se conservan. No se puede deshacer.</p></section>
 
-<section id="de" lang="de">
+<section id="pl" lang="pl"><p><a href="#trip-pl">Usuń jeden przejazd i zachowaj konto</a></p><h2>Usuń konto</h2>
+<h3>W aplikacji</h3><p>Przed usunięciem konta możesz wyeksportować jego dane. <strong>Ustawienia → Bezpieczeństwo i prywatność → Lokalizacja i Twoje dane → Eksportuj moje dane</strong></p><p>Ustawienia → Konto → Usuń konto</p>
+<p>Aby potwierdzić, wpisz <code>USUŃ</code>. Jeśli konto utworzono przez Apple, potwierdź ponownie przez Apple.</p>
+<h3>Bez aplikacji</h3><p>Z adresu przypisanego do konta Carmeo napisz na <a href="mailto:support@getcarmeo.app?subject=Delete%20my%20Carmeo%20account">support@getcarmeo.app</a>. W temacie wpisz „Delete my Carmeo account”. Usuniemy konto w ciągu 30 dni i potwierdzimy to e-mailem.</p><p>Usuwamy konto, powiązanie z usługą producenta, historię pojazdów, przejazdy, ładowania, tankowania, oś czasu, powiadomienia, miejsca, ustawienia i tokeny urządzeń. Konto u producenta pozostaje bez zmian.</p><p>Gdy usuwasz konto, aplikacja rozpoczyna też usuwanie lokalnych wersji roboczych przejazdów. Na zablokowanym urządzeniu lub zegarku bez połączenia usunięcie niektórych danych może nastąpić później. Dzienniki i kopie zapasowe mają odrębne okresy przechowywania.</p><p>Dzienniki serwera są przechowywane do 30 dni. <span id="backups-pl">Do przywrócenia bazy danych dostępne są codzienne kopie zapasowe z ostatnich 7 dni. Nie znamy dokładnego terminu trwałego usunięcia wszystkich kopii.</span></p><h2 id="trip-pl">Usuń jeden przejazd i zachowaj konto</h2><p>Jako właściciel auta otwórz przejazd na liście. Na dole szczegółów przejazdu wybierz poniższą opcję i potwierdź.</p><p><strong>Przejazdy → Usuń przejazd → Usuń</strong></p><p>Przejazd i jego trasa zostaną usunięte na zawsze; przebieg i dane baterii pozostają. Tego nie można cofnąć.</p><p><a href="pl/privacy.html">Polityka prywatności</a></p></section>
+
+<section id="de" lang="de"><p><a href="#trip-de">Eine Fahrt löschen und das Konto behalten</a></p>
 <h2>Dein Carmeo-Konto löschen (Deutsch)</h2>
-<h3>In der App (sofort)</h3>
+<h3>In der App</h3>
 <ol>
 <li>Öffne Carmeo und melde dich an.</li>
 <li>Geh zu <strong>Einstellungen → Konto → Konto löschen</strong>.</li>
 <li>Gib zur Bestätigung <code>LÖSCHEN</code> ein. Wenn du dich mit Apple registriert hast, bestätige noch einmal mit Apple.</li>
 </ol>
-<p>Optional, vor dem Löschen: <strong>Einstellungen → Sicherheit und Datenschutz → Standort und deine Daten → Meine Daten exportieren</strong> gibt dir eine Kopie all deiner Daten.</p>
+<p>Optional, vor dem Löschen: <strong>Einstellungen → Sicherheit und Datenschutz → Standort und deine Daten → Meine Daten exportieren</strong> gibt dir eine Kopie deiner Kontodaten. Lokale Fahrtentwürfe sind darin nicht enthalten.</p>
 
 <h3>Ohne die App</h3>
 <p>Schick eine E-Mail von der Adresse deines Carmeo-Kontos an <a href="mailto:support@getcarmeo.app?subject=Mein%20Carmeo-Konto%20l%C3%B6schen">support@getcarmeo.app</a> mit dem Betreff <em>Mein Carmeo-Konto löschen</em>. Wir löschen das Konto innerhalb von 30 Tagen (meist innerhalb weniger Tage) und bestätigen es per E-Mail.</p>
 
 <h3>Was gelöscht wird</h3>
-<p>Alles, was mit dem Konto verbunden ist, sofort: dein Konto (E-Mail, Name), die Verbindung zu deinem Chery- oder OMODA | JAECOO-Konto (verschlüsselte Sitzung und PIN), deine Autos und ihr Statusverlauf, Fahrten, Lade- und Tankprotokolle, die Zeitleiste, Mitteilungen, Orte, Einstellungen und die Token deiner Geräte. Nichts wird aufbewahrt.</p>
-<p>Nur dies bleibt kurz erhalten: Serverprotokolle (keine VIN, Logins maskiert) bis zu 30 Tage und Datenbank-Backups unseres Anbieters bis zu 7 Tage; sie werden automatisch gelöscht. Dein Chery- oder OMODA | JAECOO-Konto selbst ist nicht betroffen – es gehört dem Hersteller.</p>
-<p>Details: <a href="privacy.html#de">Datenschutzerklärung</a>.</p>
-</section>
+<p>Dein Konto (E-Mail, Name), die Verbindung zu deinem Chery- oder OMODA | JAECOO-Konto (verschlüsselte Sitzung und PIN), deine Autos und ihr Statusverlauf, Fahrten, Lade- und Tankprotokolle, die Zeitleiste, Mitteilungen, Orte, Einstellungen und die Token deiner Geräte.</p>
+<p>Wenn du dein Konto löschst, beginnt die App auch mit dem Löschen der lokalen Fahrtentwürfe. Auf einem gesperrten Gerät oder einer Uhr ohne Verbindung kann sich die Löschung einzelner Daten verzögern. Für Protokolle und Sicherungskopien gelten eigene Aufbewahrungsfristen.</p><p>Wir speichern Serverprotokolle bis zu 30 Tage lang. Sie enthalten keine Fahrzeugidentifikationsnummer, und die Anmeldedaten sind maskiert. <span id="backups-de">Für die Wiederherstellung der Datenbank stehen die täglichen Sicherungskopien der letzten 7 Tage zur Verfügung. Wann alle Kopien endgültig gelöscht werden, ist uns nicht genau bekannt.</span> Dein Chery- oder OMODA | JAECOO-Konto selbst ist nicht betroffen – es gehört dem Hersteller.</p>
+<p>Details: <a href="de/privacy.html">Datenschutzerklärung</a>.</p>
+<h2 id="trip-de">Eine Fahrt löschen und das Konto behalten</h2><p>Öffne als Fahrzeugeigentümer die Fahrt in der Fahrtenliste. Wähle unten in den Fahrtdetails die folgende Aktion und bestätige sie.</p><p><strong>Fahrten → Fahrt löschen → Löschen</strong></p><p>Die Fahrt und ihre Route werden endgültig gelöscht; Kilometerstand und Akkudaten bleiben. Das lässt sich nicht rückgängig machen.</p></section>
 
-<section id="cs" lang="cs">
+<section id="cs" lang="cs"><p><a href="#trip-cs">Smazání jedné jízdy bez zrušení účtu</a></p>
 <h2>Smazání účtu Carmeo (čeština)</h2>
-<h3>V aplikaci (okamžitě)</h3>
+<h3>V aplikaci</h3>
 <ol>
 <li>Otevři Carmeo a přihlas se.</li>
 <li>Jdi do <strong>Nastavení → Účet → Smazat účet</strong>.</li>
 <li>Pro potvrzení napiš <code>SMAZAT</code>. Pokud ses registroval přes Apple, potvrď to ještě jednou u Applu.</li>
 </ol>
-<p>Volitelně, před smazáním: <strong>Nastavení → Zabezpečení a soukromí → Poloha a tvoje data → Exportovat moje data</strong> ti dá kopii všech tvých údajů.</p>
+<p>Volitelně, před smazáním: <strong>Nastavení → Zabezpečení a soukromí → Poloha a tvoje data → Exportovat moje data</strong> ti poskytne kopii údajů účtu. Místní koncepty jízd nejsou součástí exportu.</p>
 
 <h3>Bez aplikace</h3>
 <p>Pošli e-mail z adresy svého účtu Carmeo na <a href="mailto:support@getcarmeo.app?subject=Smazat%20m%C5%AFj%20%C3%BA%C4%8Det%20Carmeo">support@getcarmeo.app</a> s předmětem <em>Smazat můj účet Carmeo</em>. Účet smažeme do 30 dnů (obvykle do několika dnů) a potvrdíme to e-mailem.</p>
 
 <h3>Co se smaže</h3>
-<p>Vše, co je s účtem spojené, okamžitě: tvůj účet (e-mail, jméno), propojení s tvým účtem Chery nebo OMODA | JAECOO (šifrovaná relace a PIN), tvoje auta a historie jejich stavu, jízdy, záznamy nabíjení a tankování, časová osa, oznámení, místa, nastavení a tokeny tvých zařízení. Nic se neuchovává.</p>
-<p>Krátce zůstávají jen: záznamy serveru (bez VIN, přihlašovací jména maskovaná) až 30 dní a zálohy databáze našeho poskytovatele až 7 dní; smažou se automaticky. Samotný tvůj účet Chery nebo OMODA | JAECOO není dotčen – patří výrobci.</p>
-<p>Podrobnosti: <a href="privacy.html#cs">Zásady ochrany soukromí</a>.</p>
-</section>
+<p>Tvůj účet (e-mail, jméno), propojení s tvým účtem Chery nebo OMODA | JAECOO (šifrovaná relace a PIN), tvoje auta a historie jejich stavu, jízdy, záznamy nabíjení a tankování, časová osa, oznámení, místa, nastavení a tokeny tvých zařízení.</p>
+<p>Když smažeš účet, aplikace začne mazat i místní koncepty jízd. Na uzamčeném zařízení nebo hodinkách bez připojení může smazání některých údajů trvat déle. Pro protokoly a zálohy platí samostatné doby uchování.</p><p>Záznamy serveru uchováváme nejvýše 30 dní. Neobsahují VIN a přihlašovací jména jsou skrytá. <span id="backups-cs">K obnovení databáze jsou k dispozici denní zálohy za posledních 7 dní. Nevíme přesně, kdy budou všechny kopie trvale odstraněny.</span> Samotný tvůj účet Chery nebo OMODA | JAECOO není dotčen – patří výrobci.</p>
+<p>Podrobnosti: <a href="cs/privacy.html">Zásady ochrany soukromí</a>.</p>
+<h2 id="trip-cs">Smazání jedné jízdy bez zrušení účtu</h2><p>Jako majitel auta otevři jízdu v seznamu jízd. Dole v podrobnostech jízdy vyber následující možnost a potvrď ji.</p><p><strong>Jízdy → Smazat jízdu → Smazat</strong></p><p>Jízda i její trasa se smažou natrvalo; tachometr a data baterie zůstanou. Nelze to vrátit.</p></section>
 
-<section id="sk" lang="sk">
+<section id="sk" lang="sk"><p><a href="#trip-sk">Vymazanie jednej jazdy bez zrušenia účtu</a></p>
 <h2>Vymazanie účtu Carmeo (slovenčina)</h2>
-<h3>V aplikácii (okamžite)</h3>
+<h3>V aplikácii</h3>
 <ol>
 <li>Otvor Carmeo a prihlás sa.</li>
 <li>Choď do <strong>Nastavenia → Účet → Vymazať účet</strong>.</li>
 <li>Na potvrdenie napíš <code>VYMAZAŤ</code>. Ak si sa registroval cez Apple, potvrď to ešte raz v Apple.</li>
 </ol>
-<p>Voliteľne, pred vymazaním: <strong>Nastavenia → Zabezpečenie a súkromie → Poloha a tvoje údaje → Exportovať moje dáta</strong> ti dá kópiu všetkých tvojich údajov.</p>
+<p>Voliteľne, pred vymazaním: <strong>Nastavenia → Zabezpečenie a súkromie → Poloha a tvoje údaje → Exportovať moje dáta</strong> ti poskytne kópiu údajov účtu. Miestne koncepty jázd nie sú súčasťou exportu.</p>
 
 <h3>Bez aplikácie</h3>
 <p>Pošli e-mail z adresy svojho účtu Carmeo na <a href="mailto:support@getcarmeo.app?subject=Vymaza%C5%A5%20m%C3%B4j%20%C3%BA%C4%8Det%20Carmeo">support@getcarmeo.app</a> s predmetom <em>Vymazať môj účet Carmeo</em>. Účet vymažeme do 30 dní (zvyčajne do niekoľkých dní) a potvrdíme to e-mailom.</p>
 
 <h3>Čo sa vymaže</h3>
-<p>Všetko, čo je s účtom spojené, okamžite: tvoj účet (e-mail, meno), prepojenie s tvojím účtom Chery alebo OMODA | JAECOO (šifrovaná relácia a PIN), tvoje autá a história ich stavu, jazdy, záznamy nabíjania a tankovania, časová os, upozornenia, miesta, nastavenia a tokeny tvojich zariadení. Nič sa neuchováva.</p>
-<p>Krátko zostávajú len: záznamy servera (bez VIN, prihlasovacie mená maskované) až 30 dní a zálohy databázy nášho poskytovateľa až 7 dní; vymažú sa automaticky. Samotný tvoj účet Chery alebo OMODA | JAECOO nie je dotknutý – patrí výrobcovi.</p>
-<p>Podrobnosti: <a href="privacy.html#sk">Zásady ochrany súkromia</a>.</p>
-</section>
+<p>Tvoj účet (e-mail, meno), prepojenie s tvojím účtom Chery alebo OMODA | JAECOO (šifrovaná relácia a PIN), tvoje autá a história ich stavu, jazdy, záznamy nabíjania a tankovania, časová os, upozornenia, miesta, nastavenia a tokeny tvojich zariadení.</p>
+<p>Keď vymažeš účet, aplikácia začne vymazávať aj miestne koncepty jázd. Na uzamknutom zariadení alebo hodinkách bez pripojenia môže vymazanie niektorých údajov trvať dlhšie. Pre protokoly a zálohy platia samostatné lehoty uchovávania.</p><p>Záznamy servera uchovávame najviac 30 dní. Neobsahujú VIN a prihlasovacie mená sú skryté. <span id="backups-sk">Na obnovenie databázy sú k dispozícii denné zálohy za posledných 7 dní. Nevieme presne, kedy budú všetky kópie natrvalo odstránené.</span> Samotný tvoj účet Chery alebo OMODA | JAECOO nie je dotknutý – patrí výrobcovi.</p>
+<p>Podrobnosti: <a href="sk/privacy.html">Zásady ochrany súkromia</a>.</p>
+<h2 id="trip-sk">Vymazanie jednej jazdy bez zrušenia účtu</h2><p>Ako majiteľ auta otvor jazdu v zozname jázd. Dole v podrobnostiach jazdy vyber nasledujúcu možnosť a potvrď ju.</p><p><strong>Jazdy → Vymazať jazdu → Vymazať</strong></p><p>Jazda aj jej trasa sa vymažú natrvalo; tachometer a údaje batérie zostanú. Nedá sa to vrátiť.</p></section>
 
-<section id="it" lang="it">
+<section id="it" lang="it"><p><a href="#trip-it">Eliminare un viaggio senza eliminare l’account</a></p>
 <h2>Eliminare l’account Carmeo (italiano)</h2>
-<h3>Nell’app (subito)</h3>
+<h3>Nell’app</h3>
 <ol>
 <li>Apri Carmeo e accedi.</li>
 <li>Vai su <strong>Impostazioni → Account → Elimina account</strong>.</li>
 <li>Scrivi <code>ELIMINA</code> per confermare. Se ti sei registrato con Apple, conferma ancora una volta con Apple.</li>
 </ol>
-<p>Facoltativo, prima di eliminare: <strong>Impostazioni → Sicurezza e privacy → Posizione e i tuoi dati → Esporta i miei dati</strong> ti dà una copia di tutti i tuoi dati.</p>
+<p>Facoltativo, prima di eliminare: <strong>Impostazioni → Sicurezza e privacy → Posizione e i tuoi dati → Esporta i miei dati</strong> ti dà una copia dei dati del tuo account. Le bozze dei viaggi salvate localmente sono escluse.</p>
 
 <h3>Senza l’app</h3>
 <p>Invia un’e-mail dall’indirizzo del tuo account Carmeo a <a href="mailto:support@getcarmeo.app?subject=Elimina%20il%20mio%20account%20Carmeo">support@getcarmeo.app</a> con oggetto <em>Elimina il mio account Carmeo</em>. Eliminiamo l’account entro 30 giorni (di solito in pochi giorni) e te lo confermiamo per e-mail.</p>
 
 <h3>Cosa viene eliminato</h3>
-<p>Tutto quello che è legato all’account, subito: il tuo account (e-mail, nome), il collegamento al tuo account Chery (sessione cifrata e PIN), le tue auto e la cronologia del loro stato, viaggi, registri di ricariche e rifornimenti, linea del tempo, notifiche, luoghi, impostazioni e i token dei tuoi dispositivi. Non resta nulla.</p>
-<p>Restano solo per breve tempo: i log del server (nessun VIN, login mascherati) fino a 30 giorni, e i backup del database del nostro fornitore fino a 7 giorni; vengono eliminati automaticamente. Il tuo account Chery in sé non viene toccato – appartiene a Chery.</p>
-<p>Dettagli: <a href="privacy.html#it">Informativa sulla privacy</a>.</p>
-</section>
+<p>Il tuo account (e-mail, nome), il collegamento al tuo account Chery (sessione cifrata e PIN), le tue auto e la cronologia del loro stato, viaggi, registri di ricariche e rifornimenti, linea del tempo, notifiche, luoghi, impostazioni e i token dei tuoi dispositivi.</p>
+<p>Quando elimini l’account, l’app avvia anche la cancellazione delle bozze dei viaggi salvate localmente. Su un dispositivo bloccato o un orologio offline, l’eliminazione di alcuni dati può subire ritardi. I registri e le copie di sicurezza hanno tempi di conservazione distinti.</p><p>Conserviamo i log del server per un massimo di 30 giorni, senza VIN e con i dati di accesso oscurati. <span id="backups-it">Per ripristinare il database sono disponibili i backup giornalieri degli ultimi 7 giorni. Non sappiamo esattamente quando tutte le copie vengono eliminate in modo definitivo.</span> Il tuo account Chery in sé non viene toccato – appartiene a Chery.</p>
+<p>Dettagli: <a href="it/privacy.html">Informativa sulla privacy</a>.</p>
+<h2 id="trip-it">Eliminare un viaggio senza eliminare l’account</h2><p>Come proprietario dell’auto, apri il viaggio nell’elenco. In fondo ai dettagli del viaggio, scegli l’azione seguente e conferma.</p><p><strong>Viaggi → Elimina viaggio → Elimina</strong></p><p>Il viaggio e il suo percorso vengono eliminati definitivamente; il contachilometri e i dati della batteria restano. Non si può annullare.</p></section>
 
-<section id="fr" lang="fr">
+<section id="fr" lang="fr"><p><a href="#trip-fr">Supprimer un trajet en conservant votre compte</a></p>
 <h2>Supprimer votre compte Carmeo (français)</h2>
-<h3>Dans l’app (immédiat)</h3>
+<h3>Dans l’app</h3>
 <ol>
 <li>Ouvrez Carmeo et connectez-vous.</li>
 <li>Allez dans <strong>Réglages → Compte → Supprimer le compte</strong>.</li>
 <li>Saisissez <code>SUPPRIMER</code> pour confirmer. Si vous vous êtes inscrit avec Apple, confirmez encore une fois avec Apple.</li>
 </ol>
-<p>En option, avant la suppression : <strong>Réglages → Sécurité et confidentialité → Position et vos données → Exporter mes données</strong> vous donne une copie de toutes vos données.</p>
+<p>En option, avant la suppression : <strong>Réglages → Sécurité et confidentialité → Position et vos données → Exporter mes données</strong> vous donne une copie des données de votre compte. Les brouillons de trajet locaux sont exclus de l’export.</p>
 
 <h3>Sans l’app</h3>
 <p>Envoyez un e-mail depuis l’adresse de votre compte Carmeo à <a href="mailto:support@getcarmeo.app?subject=Supprimer%20mon%20compte%20Carmeo">support@getcarmeo.app</a> avec l’objet <em>Supprimer mon compte Carmeo</em>. Nous supprimons le compte sous 30 jours (en général en quelques jours) et le confirmons par e-mail.</p>
 
 <h3>Ce qui est supprimé</h3>
-<p>Tout ce qui est lié au compte, en une fois : votre compte (e-mail, nom), la connexion à votre compte Chery (session chiffrée et PIN), vos voitures et l’historique de leur état, les trajets, les journaux de recharge et de pleins, la frise, les notifications, les lieux, les réglages et les jetons de vos appareils. Rien n’est conservé.</p>
-<p>Seuls ceux-ci restent un court moment : les journaux du serveur (sans numéro de châssis, identifiants masqués) jusqu’à 30 jours, et les sauvegardes de la base de données de notre prestataire jusqu’à 7 jours ; ils sont supprimés automatiquement. Votre compte Chery lui-même n’est pas concerné – il appartient à Chery.</p>
-<p>Détails : <a href="privacy.html#fr">Politique de confidentialité</a>.</p>
-</section>
+<p>Votre compte (e-mail, nom), la connexion à votre compte Chery (session chiffrée et PIN), vos voitures et l’historique de leur état, les trajets, les journaux de recharge et de pleins, la frise, les notifications, les lieux, les réglages et les jetons de vos appareils.</p>
+<p>Lorsque vous supprimez votre compte, l’application commence aussi à effacer les brouillons de trajet locaux. La suppression de certaines données peut être retardée sur un appareil verrouillé ou une montre hors ligne. Les journaux et les sauvegardes ont des durées de conservation distinctes.</p><p>Nous conservons les journaux du serveur pendant 30 jours au maximum, sans numéro de châssis et avec les identifiants masqués. <span id="backups-fr">Pour restaurer la base de données, nous disposons des sauvegardes quotidiennes des 7 derniers jours. Nous ne savons pas exactement quand toutes les copies sont définitivement supprimées.</span> Votre compte Chery lui-même n’est pas concerné – il appartient à Chery.</p>
+<p>Détails : <a href="fr/privacy.html">Politique de confidentialité</a>.</p>
+<h2 id="trip-fr">Supprimer un trajet en conservant votre compte</h2><p>En tant que propriétaire de la voiture, ouvrez le trajet dans la liste. En bas de la fiche du trajet, sélectionnez l’action ci-dessous et confirmez.</p><p><strong>Trajets → Supprimer le trajet → Supprimer</strong></p><p>Le trajet et son itinéraire sont supprimés définitivement ; le kilométrage et les données de batterie restent. C&#x27;est irréversible.</p></section>
 
-<section id="nl" lang="nl">
+<section id="nl" lang="nl"><p><a href="#trip-nl">Eén rit verwijderen en je account behouden</a></p>
 <h2>Je Carmeo-account verwijderen (Nederlands)</h2>
-<h3>In de app (direct)</h3>
+<h3>In de app</h3>
 <ol>
 <li>Open Carmeo en log in.</li>
 <li>Ga naar <strong>Instellingen → Account → Account verwijderen</strong>.</li>
 <li>Typ <code>VERWIJDEREN</code> om te bevestigen. Heb je je met Apple aangemeld, bevestig dan nog een keer met Apple.</li>
 </ol>
-<p>Optioneel, vóór het verwijderen: <strong>Instellingen → Beveiliging en privacy → Locatie en je gegevens → Mijn gegevens exporteren</strong> geeft je een kopie van al je gegevens.</p>
+<p>Optioneel, vóór het verwijderen: <strong>Instellingen → Beveiliging en privacy → Locatie en je gegevens → Mijn gegevens exporteren</strong> geeft je een kopie van je accountgegevens. Lokale ritconcepten vallen buiten de export.</p>
 
 <h3>Zonder de app</h3>
 <p>Stuur vanaf het e-mailadres van je Carmeo-account een e-mail naar <a href="mailto:support@getcarmeo.app?subject=Mijn%20Carmeo-account%20verwijderen">support@getcarmeo.app</a> met als onderwerp <em>Mijn Carmeo-account verwijderen</em>. We verwijderen het account binnen 30 dagen (meestal binnen een paar dagen) en bevestigen dit per e-mail.</p>
 
 <h3>Wat wordt verwijderd</h3>
-<p>Alles wat aan het account gekoppeld is, in één keer: je account (e-mail, naam), de koppeling met je Chery-account (versleutelde sessie en pincode), je auto’s en hun statusgeschiedenis, ritten, laad- en tanklogboeken, tijdlijn, meldingen, plaatsen, instellingen en de tokens van je apparaten. Er wordt niets bewaard.</p>
-<p>Alleen dit blijft korte tijd bestaan: serverlogs (zonder chassisnummer, inloggegevens gemaskeerd) tot 30 dagen, en databaseback-ups van onze provider tot 7 dagen; ze worden automatisch verwijderd. Je Chery-account zelf wordt niet geraakt – dat is van Chery.</p>
-<p>Details: <a href="privacy.html#nl">Privacybeleid</a>.</p>
-</section>
+<p>Je account (e-mail, naam), de koppeling met je Chery-account (versleutelde sessie en pincode), je auto’s en hun statusgeschiedenis, ritten, laad- en tanklogboeken, tijdlijn, meldingen, plaatsen, instellingen en de tokens van je apparaten.</p>
+<p>Als je je account verwijdert, begint de app ook met het verwijderen van lokale ritconcepten. Op een vergrendeld apparaat of een offline horloge kan het verwijderen van sommige gegevens langer duren. Voor logboeken en back-ups gelden aparte bewaartermijnen.</p><p>We bewaren de serverlogs maximaal 30 dagen. Ze bevatten geen chassisnummer en de inloggegevens zijn afgeschermd. <span id="backups-nl">Voor het herstellen van de database zijn de dagelijkse back-ups van de afgelopen 7 dagen beschikbaar. We weten niet precies wanneer alle kopieën definitief worden verwijderd.</span> Je Chery-account zelf wordt niet geraakt – dat is van Chery.</p>
+<p>Details: <a href="nl/privacy.html">Privacybeleid</a>.</p>
+<h2 id="trip-nl">Eén rit verwijderen en je account behouden</h2><p>Open als eigenaar van de auto de rit in de rittenlijst. Kies onderaan de ritgegevens de volgende optie en bevestig je keuze.</p><p><strong>Ritten → Rit verwijderen → Verwijderen</strong></p><p>De rit en de route worden definitief verwijderd; de kilometerstand en de accugegevens blijven. Het kan niet ongedaan worden gemaakt.</p></section>
+
+<section id="pt" lang="pt-PT"><h2>Eliminar a conta</h2><p><a href="#trip-pt">Eliminar uma viagem sem apagar a conta</a></p>
+<h2>Na app</h2>
+<ol>
+<li>Abre o Carmeo e inicia sessão.</li>
+<li>Vai a <strong>Definições → Conta → Eliminar conta</strong>.</li>
+<li>Escreve <code>ELIMINAR</code> para confirmar. Se te registaste com a Apple, confirma novamente com a Apple.</li>
+</ol>
+<p>Antes de eliminares a conta, podes obter uma cópia dos dados em <strong>Definições → Segurança e privacidade → Localização e dados pessoais → Exportar os meus dados</strong>.</p>
+<h2>Sem a app</h2>
+<p>Usa o email associado à tua conta Carmeo para escrever para <a href="mailto:support@getcarmeo.app?subject=Delete%20my%20Carmeo%20account">support@getcarmeo.app</a> com o assunto <em lang="en">Delete my Carmeo account</em>. Eliminamos a conta no prazo de 30 dias, geralmente em poucos dias, e confirmamos por email.</p>
+<h2>O que é eliminado</h2>
+<p>Eliminamos tudo o que está associado à conta, incluindo email e nome, ligação à conta Chery (sessão e PIN encriptados), carros e histórico de estado, viagens, registos de cargas e abastecimentos, cronologia, notificações, locais, definições e tokens dos dispositivos.</p>
+<p>Ao eliminar a conta, a aplicação inicia também a eliminação dos rascunhos de viagens guardados localmente. Num dispositivo bloqueado ou num relógio sem ligação, a eliminação de alguns dados pode demorar mais tempo. Os registos e as cópias de segurança têm prazos de conservação próprios.</p><p>Permanecem temporariamente os registos do servidor, sem VIN e com identificadores de acesso ocultados, até 30 dias. <span id="backups-pt">Para restaurar a base de dados, estão disponíveis as cópias de segurança diárias dos últimos 7 dias. Não sabemos exatamente quando são eliminadas definitivamente todas as cópias.</span> A conta Chery pertence à Chery e não é afetada.</p>
+<p>Consulta a <a href="pt/privacy.html">Política de Privacidade</a>.</p>
+<h2 id="trip-pt">Eliminar uma viagem sem apagar a conta</h2><p>Como proprietário do automóvel, abre a viagem na lista. No fim dos detalhes da viagem, escolhe a opção abaixo e confirma.</p><p><strong>Viagens → Eliminar viagem → Eliminar</strong></p><p>A viagem e o respetivo percurso são eliminados definitivamente. Os dados do conta-quilómetros e da bateria mantêm-se. Não é possível anular esta ação.</p></section>
 
 <footer><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · Contact: <a href="mailto:support@getcarmeo.app">support@getcarmeo.app</a></footer>
 </main>

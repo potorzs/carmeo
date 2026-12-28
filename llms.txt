@@ -93,7 +93,7 @@ No. Carmeo is free to use. If you like it, you can [donate via Ko-fi or Revolut]
 
 ### How do I delete my data?
 
-In the app: Settings → Account → Delete account – everything linked to the account is deleted at once. You can export your data first. Without the app, see [Delete your account](https://getcarmeo.app/delete-account.html).
+You can export your account data before deleting your account in Settings → Account → Delete account. Local trip drafts are excluded from the export. When you delete your account, the app also starts removing local trip drafts. Deletion of some data may be delayed on a locked device or an offline watch. Logs and backups have separate retention periods. See [Delete your account](https://getcarmeo.app/delete-account.html) or [Delete a single trip](https://getcarmeo.app/delete-account.html#trip-en).
 
 ### Who makes Carmeo?
 
