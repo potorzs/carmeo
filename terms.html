@@ -502,5 +502,32 @@ Verbraucherschutzvorschriften deines Wohnsitzlandes bleiben unberührt.</p>
 <footer><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · Contact: <a href="mailto:support@getcarmeo.app">support@getcarmeo.app</a></footer>
 </main>
 <script>(function(){var r=document.documentElement,b=document.querySelector('.themebtn');if(!b)return;var s=function(t){r.setAttribute('data-theme',t);b.setAttribute('aria-pressed',t==='light'?'true':'false')};s(r.getAttribute('data-theme')==='light'?'light':'dark');b.addEventListener('click',function(){var t=r.getAttribute('data-theme')==='light'?'dark':'light';s(t);try{localStorage.setItem('theme',t)}catch(e){}});if(window.matchMedia){var q=matchMedia('(prefers-color-scheme: light)'),f=function(){var x=null;try{x=localStorage.getItem('theme')}catch(e){}if(x!=='light'&&x!=='dark')s(q.matches?'light':'dark')};if(q.addEventListener)q.addEventListener('change',f);else if(q.addListener)q.addListener(f)}})()</script>
+<script>
+// A late font swap can move the requested language by more than a viewport.
+(function () {
+  var section = document.getElementById(location.hash.slice(1));
+  if (!section || section.tagName !== 'SECTION' || !document.fonts) return;
+  var root = document.documentElement;
+  var oldBehavior = root.style.scrollBehavior;
+  var events = ['pointerdown', 'touchstart', 'wheel', 'keydown', 'hashchange', 'pagehide'];
+  var pending = true;
+  function cancel() {
+    pending = false;
+    root.style.scrollBehavior = oldBehavior;
+    events.forEach(function (name) { window.removeEventListener(name, cancel, true); });
+  }
+  root.style.scrollBehavior = 'auto';
+  events.forEach(function (name) { window.addEventListener(name, cancel, {capture:true, passive:true}); });
+  window.addEventListener('load', function () {
+    document.fonts.ready.then(function () {
+      requestAnimationFrame(function () {
+        if (!pending) return;
+        if (location.hash === '#' + section.id) section.scrollIntoView({block:'start', behavior:'instant'});
+        cancel();
+      });
+    });
+  }, {once:true});
+})();
+</script>
 </body>
 </html>
