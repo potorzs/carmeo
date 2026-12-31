@@ -1,0 +1,13 @@
+/* 2026-12-31: feature rows, plain list, prose privacy, maker story */
+.ex{border-top:1px solid var(--card-line)}
+.ex>a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:56px;align-items:center;padding:36px 0;border-bottom:1px solid var(--card-line);color:var(--text);text-decoration:none}
+.ex h3{font-size:26px;line-height:1.2;font-weight:600}.ex>a:hover h3{color:var(--link)}
+.ex p{margin-top:10px;color:var(--soft);max-width:560px}
+.ex img{width:100%;height:auto;border-radius:16px}
+.also{margin-top:32px;color:var(--soft);max-width:760px}
+.also a{color:var(--link)}
+.prose{max-width:760px}.prose p{margin-top:16px;color:var(--soft)}.prose p b{color:var(--text);font-weight:600}
+.maker.story{display:block;padding:0;border:0;background:none;max-width:760px}
+.maker.story h2{font-size:44px;line-height:1.1;letter-spacing:-.02em}
+.maker.story p{font-size:18px;line-height:1.6}
+@media (max-width:760px){.ex>a{grid-template-columns:minmax(0,1fr);gap:18px;padding:26px 0}.ex h3{font-size:21px}.maker.story{padding:0}.maker.story h2{font-size:30px}.maker.story p{font-size:16px}}
