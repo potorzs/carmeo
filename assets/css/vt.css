@@ -1,0 +1,5 @@
+/* 2026-12-31: the picture of an example glides into the feature page (cross-document view transition; other browsers just navigate) */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}
+.vt0,.x0>img{view-transition-name:warm}.vt1,.x1>img{view-transition-name:alerts}.vt2,.x2>img{view-transition-name:cost}.vt3,.x3>img{view-transition-name:drive}
+::view-transition-group(*){animation-duration:.5s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+.cir .x>img{view-transition-name:none}}

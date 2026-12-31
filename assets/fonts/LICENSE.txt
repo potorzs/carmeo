@@ -1,6 +1,11 @@
 Inter – Copyright The Inter Project Authors (https://github.com/rsms/inter)
 Space Grotesk – Copyright The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
-Both fonts are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org). Files from the Fontsource packages @fontsource-variable/inter and @fontsource-variable/space-grotesk.
+Barlow Condensed – Copyright The Barlow Project Authors (https://github.com/jpt/barlow)
+DM Serif Display – Copyright The DM Serif Display Project Authors (https://github.com/googlefonts/dm-fonts)
+Jost – Copyright The Jost Project Authors (https://github.com/indestructible-type/Jost)
+Playfair Display – Copyright The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display)
+Unbounded – Copyright The Unbounded Project Authors (https://github.com/w3f/unbounded)
+All of these fonts are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org). Inter and Space Grotesk: files from the Fontsource packages @fontsource-variable/inter and @fontsource-variable/space-grotesk.
 
 Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 
