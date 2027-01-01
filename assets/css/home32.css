@@ -49,6 +49,8 @@ html:not(.js) .js-only{display:none}
 .fn .bx{display:block;position:relative;max-width:420px;margin-top:18px}
 .fn .bx .phone{position:relative;overflow:hidden;width:100%;border:0;border-radius:22px;box-shadow:none;background:var(--card);aspect-ratio:var(--r)}
 .fn .bx .phone img,.fn .bx .phone video{position:absolute;inset:auto;left:var(--x);top:var(--y);width:var(--w);height:auto;max-width:none;object-fit:fill}
+/* the box of the clip is final before it loads: Safari showed the resize for a moment */
+.fn .bx .phone video{aspect-ratio:586/1268}
 /* crops of the 586 x 1268 app picture: w = full width / shown width, x and y in per cent of the shown box */
 .fn.home{--r:522/432;--w:104.6%;--x:-2.3%;--y:-58.3%}
 .fn.open{--r:558/892;--w:105.02%;--x:-2.51%;--y:-19.06%}

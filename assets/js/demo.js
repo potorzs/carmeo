@@ -26,7 +26,9 @@
       if (p) p.catch(function (e) { if (e.name === 'NotAllowedError') { paused = true; paintBtn(btn, paused); } });
     };
     v.muted = true;
-    v.addEventListener('playing', function () { v.classList.add('on'); });
+    var show = function () { v.classList.add('on'); };
+    // shown only when its first picture is really there, the still stays until then
+    v.addEventListener('playing', function () { if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(show); else show(); });
     btn.addEventListener('click', function () { paused = !paused; paintBtn(btn, paused); if (paused) v.pause(); else run(); });
     paintBtn(btn, paused);
     watch(box, function (x) { seen = x; if (x) run(); else v.pause(); });

@@ -25,7 +25,7 @@ new MutationObserver(paint).observe(root,{attributes:true,attributeFilter:['data
 /* 1. az autó: képkockák, a közeli néhány van csak kibontva a memóriában */
 const N=105,cv=$('#cv'),cx=cv.getContext('2d'),blob=[],bmp=new Map,busy=new Set;let want=0,shown=-1;
 const light=navigator.connection?.saveData; // adattakarékos módban csak minden negyedik kocka
-const draw=()=>{let b=-1;if(bmp.size)$('#fst').hidden=true;for(const k of bmp.keys())if(b<0||Math.abs(k-want)<Math.abs(b-want))b=k;if(b>=0&&b!==shown){cx.clearRect(0,0,900,600);cx.drawImage(bmp.get(b),0,0,900,600);shown=b}};
+const draw=()=>{let b=-1;for(const k of bmp.keys())if(b<0||Math.abs(k-want)<Math.abs(b-want))b=k;if(b<0||shown<0&&Math.abs(b-want)>2)return;$('#fst').hidden=true;if(b>=0&&b!==shown){cx.clearRect(0,0,900,600);cx.drawImage(bmp.get(b),0,0,900,600);shown=b}};
 const open=async i=>{if(!blob[i]||bmp.has(i)||busy.has(i))return;busy.add(i);try{let b;if(self.createImageBitmap)b=await createImageBitmap(blob[i]);else{b=new Image;b.src=URL.createObjectURL(blob[i]);await b.decode()}bmp.set(i,b);
  if(bmp.size>26){const far=[...bmp.keys()].sort((a,c)=>Math.abs(c-want)-Math.abs(a-want));while(bmp.size>26){const k=far.shift();if(k===shown){continue}bmp.get(k).close?.();bmp.delete(k)}}}catch(_){}busy.delete(i);draw()};
 const near=()=>{let n=0;for(let d=0;d<N&&n<14;d++)for(const i of d?[want+d,want-d]:[want])if(blob[i]){n++;open(i)}};
